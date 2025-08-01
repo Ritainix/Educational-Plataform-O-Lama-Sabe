@@ -1,0 +1,462 @@
+ALGORITMOS APLICADOS À ENGENHARIA I
+
+EXERCÍCIOS AULA 4 – versão 3
+1º Exercício
+Dado o fluxograma abaixo, montar um pseudocódigo
+1 Programa TesteLampada
+equivalente.
+2 Var Lampada, Interruptor, Soquete: Booleano
+3
+
+Início
+
+4,5,6
+
+Lâmpada, Interruptor,
+Soquete
+
+7
+
+“Aperte o interruptor”
+
+8
+
+NÃO 11
+
+A lâmpada
+acendeu?
+9
+
+3 Início
+4 Leia Lampada
+5 Leia Interruptor
+6 Leia Soquete
+7 Escreva “Aperte o interruptor”
+8 Se Lampada=1
+9 Então
+Escreva “Funcionamento normal”
+10
+11 Senão
+12
+Se Lampada=0
+Então
+13
+14
+Escreva “Troquei a lâmpada
+15
+Senão
+16
+Se Soquete = 0
+Então
+17
+18
+Escreva “Troque o soquete”
+Senão
+19
+20
+Se Interruptor = 0
+21
+Então
+22
+Escreva “Troque o interruptor”
+23
+Senão
+24
+Escreva “Verifique o disjuntor”
+
+25 Fim.
+
+SIM
+12
+
+A lâmpada está
+queimada?
+NÃO
+
+15
+
+O soquete está
+queimado?
+
+16
+
+NÃO
+
+19
+
+“Funcionamento
+normal”
+
+10
+
+“Troque a lâmpada”
+
+14
+
+SIM
+
+18
+
+17
+
+“Troque o soquete”
+
+O interruptor está
+com mal contato?
+
+NÃO
+24
+
+FIM
+
+13
+
+SIM 21
+20
+
+25
+
+SIM
+
+23
+
+22
+
+“Troque o
+interruptor”
+
+“Verifique o disjuntor”
+
+1
+
+ALGORITMOS APLICADOS À ENGENHARIA I
+
+2º Exercício
+Dado o pseudocódigo abaixo, montar um fluxograma
+equivalente.
+Este pseudocódigo faz a leitura de dez números e calcula a
+Início
+média dos números positivos.
+S←0
+
+Programa MediaDosPositivos
+Var S,P,I,N,MD:Inteiro
+Início
+S←0
+P←0
+Para I ← 1 Até 10 Faça
+Início
+Escreva “Digite um numero”
+Leia N;
+Se N >= 0 Então
+Início
+S←S+N
+P←P+1
+Fim Se
+Fim Para
+MD ← S/P
+Escreva “A média é:”, MD
+FIM.
+
+P←0
+
+I←1
+NÃO
+
+I <=10 ?
+SIM
+I ← I +1
+
+“Escreva um numero”
+
+N
+
+NÃO
+
+N>=0?
+SIM
+S←S+N
+
+P←P+1
+
+MD ← S/P
+
+“A média é:”, MD
+
+FIM
+
+2
+
+ALGORITMOS APLICADOS À ENGENHARIA I
+
+3º Exercício
+Dado o pseudocódigo abaixo, montar um fluxograma equivalente.
+Pretende-se elaborar um programa que permita ler um número a partir do teclado,
+e apresentar a indicação de que é positivo, negativo ou nulo.
+Entradas: Num
+Saídas: mensagens
+Descrição do problema:
+Se N = 0 então  N é nulo
+Se N > 0 então  N é positivo;
+senão  N é negativo
+Este problema faz então uso de estruturas condicionais (estruturas de seleção).
+Então podemos escrever a seguinte sequência de passos para a resolução do
+problema:
+Programa SeparaNum
+Var num:real
+Início
+Escreva "Introduza um número"
+Leia num
+Se num = 0
+Então
+Escreva "O número é nulo"
+Senão
+Se num > 0
+Então
+Escreva num, " é um número positivo"
+Senão
+Escreva num, " é um número negativo”
+Fim.
+Início
+
+“Introduza um número”
+
+Num > 0 ?
+
+NÃO
+
+SIM
+num
+Num,“ é um número positivo”
+
+Num = 0 ?
+
+NÃO
+Num,“ é um número negativo”
+
+SIM
+“O número é nulo”
+
+3
+FIM
+
+ALGORITMOS APLICADOS À ENGENHARIA I
+
+4º Exercício
+Dado o fluxograma abaixo, montar um pseudocódigo
+equivalente.
+Soma de dois números reais lidos a partir do teclado.
+
+3
+
+4
+
+5
+
+6
+
+7
+
+1 Programa SomaDoisNum
+2 Var x,y,z: Real
+3 Início
+4
+Escreva “Introduza o valor de x”
+5
+Leia x
+6
+Escreva “Introduza o valor de y”
+Leia y
+7
+8
+z←x+y
+Escreva “A soma de ”, x, “com ”, y, “ = ”, z
+9
+10 Fim.
+
+8
+
+9
+
+10
+
+4
+
+ALGORITMOS APLICADOS À ENGENHARIA I
+
+5º Exercício
+Dado o problema abaixo, montar um pseudocódigo e o
+fluxograma equivalente.
+Cálculo do zero da equação ax+b=0.
+1. Início de programa
+2. ler a, b
+3. se a é diferente de 0 então
+calcula o valor de x (ax+b=0)
+escrever “ O valor de x é ”, x
+senão escrever ¨Não há zero”
+4. Fim de programa
+
+Início
+
+3
+
+1 Programa CalculoDeZero
+2 Var a,b,x: Real
+3 Início
+4
+Leia a
+Leia b
+5
+6
+Se a<>0
+Então
+7
+8
+x ← -b/a
+9
+Escreva “O valor de x é ”, x
+10
+Senão
+Escreva “Não há zero”
+11
+12 Fim.
+
+4, 5
+
+a,b
+6
+
+7
+
+SIM
+
+a <> 0 ?
+
+NÃO
+
+10
+
+8
+
+11
+x ← -b/a
+
+9
+
+“Não há zero”
+
+“O valor de x é ”, x
+
+12
+
+FIM
+
+5
+
+ALGORITMOS APLICADOS À ENGENHARIA I
+
+6º Exercício
+Monte um fluxograma e um pseudocódigo capaz de resolver o
+cálculo da área de um trapézio qualquer.
+Lembrando que: Área do trapézio = (Base Maior + Base Menor) x Atura / 2
+1 Programa CalculoTrapezio
+2 Var BMa,BMe,Alt,Area: Real
+3 Início
+4
+Escreva “Digite as bases maior e menor e a altura”
+5
+Leia BMa
+6
+Leia BMe
+7
+Leia Alt
+8
+Area ← (BMa + BMe)*Alt/2
+Escreva “A área do trapézio é = ”, Area
+9
+10 Fim.
+3
+
+Início
+
+“Digite as bases maior e menor e a altura”
+
+4
+
+BMa,BMe,Alt
+
+5,6,7
+
+8
+
+Area ← (BMa + BMe)*Alt/2
+
+“A área do trapézio é = ”, Area
+
+9
+
+10
+
+FIM
+6
+
+ALGORITMOS APLICADOS À ENGENHARIA I
+
+7º Exercício
+Monte um fluxograma e um pseudocódigo para representar o
+preparo de um ovo frito.
+Ingredientes:
+• 1 ovo de galinha;
+• 50 ml de óleo vegetal;
+Início
+• 1 pitada de sal;
+Preparo:
+1. Coloque o óleo em uma frigideira e aqueça por 1 minuto em fogo alto;
+2. Quebre o ovo e coloque na frigideira;
+3. Coloque o sal sobre o ovo;
+ovo, oleo, sal, fogo
+4. Espere fritar;
+5. Retire o ovo frito da frigideira.
+1 Programa PreparoOvoFrito
+2 Const ovo,óleo,sal,fogo,ovofrito: Ingredientes
+3 Const frito: fritura
+4 Var ovofrito: fritura
+5 Início
+6
+ovofrito ← oleo+fogo
+Espera(1mín)
+7
+8
+ovofrito ← ovofrito+ovo
+9
+ovofrito ← ovofrito+sal
+Enquanto ovofrito <> frito
+10
+11
+Espera(1seg)
+12
+ovofrito ← ovofrito-fogo
+13 Fim.
+
+ovofrito ← oleo + fogo
+
+Espera(1mín)
+
+ovofrito ← ovofrito + ovo
+
+ovofrito ← ovofrito + sal
+
+ovofrito <> frito ?
+
+NÃO
+
+SIM
+Espera(1seg)
+
+ovofrito ← ovofrito - fogo
+
+ovofrito
+7
+FIM
+
+

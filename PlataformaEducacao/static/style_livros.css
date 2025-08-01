@@ -1,0 +1,341 @@
+body {
+    font-family: "Karma", sans-serif;
+    background: #f8fff8;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.grid-item {
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    border: 1px solid #7fafbb;
+    box-shadow: 2px 2px 2px 2px #b4d3c4;
+    text-align: center;
+    padding: 20px;
+}
+
+.livro-imagem {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+p {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #167445;
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #104e4a;
+}
+
+
+
+.content {
+    margin-top: 40px;
+}
+
+/* NAVBAR */
+ul.navbar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #16746e;
+}
+
+ul.navbar li {
+    float: left;
+}
+
+ul.navbar li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+ul.navbar li a:hover {
+    background-color: #104e4a;
+}
+
+ul.navbar li.dropdown {
+    display: inline-block;
+}
+
+ul.navbar li.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #15615c;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: white;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+.dropdown-content a:hover {
+    background-color: #111;
+}
+
+ul.navbar li img {
+    width: 30px;
+    height: auto;
+    margin: 5px;
+}
+
+
+.card-footer {
+    padding: 10px;
+    border-top: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #167445;
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #104e4a;
+}
+
+.send-icon {
+    width: 20px;
+    height: 20px;
+}
+
+ul.navbar li.right {
+    float: right;
+}
+
+.llama-icon {
+    width: 35px;
+    height: 35px;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    right: 1px;
+    top: 50%;
+    transform: translateY(-50%);
+    transform: translateZ(-50%);
+}
+
+h3 {
+    font-size: 1rem;
+    font-weight: bold;
+    color: rgb(12, 64, 38);
+    margin: 15px 0;
+    text-align: center;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.cart-button {
+    background-color: #167445;
+    border: none;
+    border-radius: 3px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.cart-button:hover {
+    background-color: #104e4a;
+}
+
+.cart-link {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.cart-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    margin: 0;
+    padding: 0;
+    position: static; 
+}
+
+.heart-icon {
+    width: 20px; 
+    height: 20px; 
+    object-fit: contain; 
+    margin: 0; 
+    padding: 0; 
+    position: static; 
+}
+
+.like-button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #167445;
+    border: none;
+    cursor: pointer;
+    
+}
+
+.like-button:hover {
+    background-color: #104e4a;
+}
+
+.heart-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.button-group1 {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.like-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #167445;
+}
+
+.like-button:hover {
+    background-color: #104e4a;
+}
+
+.heart-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.cart {
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #167445;
+}
+
+.cart:hover {
+    background-color: #104e4a;
+}
+
+.cart-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.filter-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+    background-color: #167445;
+    cursor: pointer;
+}
+
+.filter-button:hover {
+    background-color: #104e4a;
+}
+
+/* Organização dos filtros */
+.filter-container {
+    background: #c3ece6;
+    border-radius: 8px;
+    padding: 18px 20px 10px 20px;
+    margin-bottom: 30px;
+    
+    box-shadow: 2px 2px 2px 2px #aacec8;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px 24px;
+    align-items: center;
+}
+
+.checkbox-label {
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.filter-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain; 
+}

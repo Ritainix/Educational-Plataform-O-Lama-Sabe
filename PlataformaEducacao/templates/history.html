@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Histórico de Chat</title>
+    <link rel="stylesheet" href="/static/style_history.css">
+    <link rel="icon" href="/static/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <ul class="navbar">
+        <li><a href="/copy">Visão Geral</a></li>
+        <li  class="dropdown">
+            <a href="/bot">Assistente Virtual</a>
+            <div class="dropdown-content">
+                <a class="active" href="/history">Histórico</a>
+            </div>
+        </li>
+        <li class="dropdown">
+            <a>Conteúdos Educativos</a>
+            <div class="dropdown-content">
+                <a href="/videos">Vídeos</a>
+                <a href="/documents">Documentos</a>
+                <a href="/livros">Livros</a>
+                <a href="/exercicios"> Fichas de Exercícios</a>
+                <a href="/resolverExercicios">Resolver Exercícios</a>
+            </div>
+        </li>
+        <li><a href="/conteudo">Recomendações</a></li>
+        <li class="right">
+            {% if user %}
+                <a href="/logout">Logout</a>
+            {% else %}
+                <a href="/login">Login</a>
+            {% endif %}
+        </li>
+    </ul>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <h2>Histórico de Chat</h2>
+    <div class="container content centered">
+        
+        <ul class="chat-list">
+            {% for message in chat_history %}
+            <li class="chat-item {{ 'out' if message.sender == 'user' else 'in' }}">
+                <div class="chat-message">
+                    <p class="message-content">{{ message.message | safe }}</p>
+                    <span class="timestamp">{{ message.timestamp }}</span>
+                </div>
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const messages = document.querySelectorAll(".message-content");
+            messages.forEach(message => {
+                const markdown = message.textContent;
+                message.innerHTML = marked.parse(markdown);
+            });
+        });
+    </script>
+</body>
+</html>

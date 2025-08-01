@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bot</title>
+    <link rel="stylesheet" href="/static/style_bot.css">
+    <link rel="icon" href="/static/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <ul class="navbar">
+        <li><a href="/copy">Visão Geral</a></li>
+        <li  class="dropdown">
+            <a class="active" href="/bot">Assistente Virtual</a>
+            <div class="dropdown-content">
+                <a href="/history">Histórico</a>
+            </div>
+        </li>
+        <li class="dropdown">
+            <a>Conteúdos Educativos</a>
+            <div class="dropdown-content">
+                <a href="/videos">Vídeos</a>
+                <a href="/documents">Documentos</a>
+                <a href="/livros">Livros</a>
+                <a href="/exercicios"> Fichas de Exercícios</a>
+                <a href="/resolverExercicios">Resolver Exercícios</a>
+            </div>
+        </li>
+        <li><a class="active" href="/conteudo">Recomendações</a></li>
+        <li class="right">
+            {% if user %}
+                <a href="/logout">Logout</a>
+            {% else %}
+                <a href="/login">Login</a>
+            {% endif %}
+        </li>
+    </ul>
+
+    <div class="container content centered">
+        {% if login_required %}
+            <p>Por favor faça login para usar o bot.</p>
+        {% else %}
+        
+        <div class="row">
+            <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 col-12">
+                <div class="card">
+                    <div class="card-header">
+                        <span>Tuga</span>
+                        <img src="/images/llama.png" alt="Llama" class="llama-icon">
+                    </div>
+                    <div class="card-body height3" id="chat-container">
+                        <ul class="chat-list" id="chat-box">
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <textarea id="user-input" placeholder="Digita a tua mensagem..." rows="3"></textarea>
+                        <button onclick="sendMessage()" class="send-button">
+                            <img src="/images/send.png" alt="Send" class="send-icon">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% endif %}
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <script>
+        let isProcessing = false;
+
+        async function sendMessage() {
+            const userInput = document.getElementById('user-input').value.trim();
+            const sendButton = document.querySelector('.send-button');
+            const sendIcon = sendButton.querySelector('.send-icon');
+
+            if (!userInput || isProcessing) {
+                console.warn("Mensagem vazia ou o bot ainda está processar o pedido.");
+                return;
+            }
+
+            sendIcon.src = "/images/loading.png";
+            isProcessing = true;
+            sendButton.disabled = true;
+            sendButton.classList.add('disabled'); 
+            try {
+                console.log("Sending message:", userInput);
+                const response = await fetch('/chat', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ message: userInput })
+                });
+
+                if (!response.ok) {
+                    console.error("Erro na resposta do servidor:", response.status);
+                    alert("Erro ao enviar a mensagem. Tente novamente.");
+                    return;
+                }
+
+                const data = await response.json();
+                console.log("Bot response:", data.response);
+
+                const chatBox = document.getElementById('chat-box');
+                const botMessage = marked.parse(data.response); // Converte Markdown para HTML
+                chatBox.innerHTML += `
+                    <li class="out">
+                        <div class="chat-body">
+                            <div class="chat-message">
+                                <p>${userInput}</p>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="in">
+                        <div class="chat-img">
+                            <img alt="Avatar" src="/images/perfil_tuga.jpg">
+                        </div>
+                        <div class="chat-body">
+                            <div class="chat-message">
+                                <div>${botMessage}</div> <!-- Renderiza o Markdown -->
+                            </div>
+                        </div>
+                    </li>`;
+                document.getElementById('user-input').value = '';
+            } catch (error) {
+                console.error("Erro ao processar a mensagem:", error);
+                alert("Erro ao processar a mensagem. Tente novamente.");
+            } finally {
+                sendIcon.src = "/images/send.png";
+                isProcessing = false;
+                sendButton.disabled = false;
+                sendButton.classList.remove('disabled');
+            }
+        }
+
+        document.getElementById('user-input').addEventListener('keydown', function (event) {
+            if (event.key === 'Enter') {
+                if (event.shiftKey) {
+                    return;
+                } else {
+                    event.preventDefault();
+                    if (!isProcessing) {
+                        sendMessage();
+                    }
+                }
+            }
+        });
+
+        const introMessage = "{{ intro_message }}";
+        window.onload = function() {
+            const chatBox = document.getElementById('chat-box');
+            chatBox.innerHTML += `
+                <li class="in">
+                    <div class="chat-img">
+                        <img alt="Avatar" src="/images/perfil_tuga.jpg">
+                    </div>
+                    <div class="chat-body">
+                        <div class="chat-message">
+                            <p>${introMessage}</p>
+                        </div>
+                    </div>
+                </li>`;
+        };
+    </script>
+    
+</body>
+</html>

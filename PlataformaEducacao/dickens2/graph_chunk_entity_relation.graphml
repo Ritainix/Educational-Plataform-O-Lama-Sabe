@@ -1,0 +1,816 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="source_id" attr.type="string" />
+  <key id="d5" for="edge" attr.name="keywords" attr.type="string" />
+  <key id="d4" for="edge" attr.name="description" attr.type="string" />
+  <key id="d3" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d2" for="node" attr.name="source_id" attr.type="string" />
+  <key id="d1" for="node" attr.name="description" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="&quot;LÓGICA DE PROGRAMAÇÃO&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"LÓGICA DE PROGRAMAÇÃO é um conceito fundamental na programação de computadores, que envolve a criação de algoritmos e a resolução de problemas."</data>
+      <data key="d2">chunk-a6bcc5835d0aa84aad787fce8079cea6</data>
+    </node>
+    <node id="&quot;ALGORITMOS&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"ALGORITMOS são sequências de instruções que um computador pode executar para resolver um problema ou realizar uma tarefa."</data>
+      <data key="d2">chunk-a6bcc5835d0aa84aad787fce8079cea6</data>
+    </node>
+    <node id="&quot;YOUTUBE&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"A YouTube é uma plataforma de compartilhamento de vídeos, onde o vídeo sobre Pseudocódigo foi publicado."&lt;SEP&gt;"O YouTube é uma plataforma de vídeos que hospeda o vídeo sobre o ChatGPT."&lt;SEP&gt;Erro: 429, {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01jq77e0wce9xv3ab9t38mn08z` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 11540, Requested 842. Please try again in 1.908s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+&lt;SEP&gt;"YouTube é uma plataforma de compartilhamento de vídeos que hospeda conteúdo de diversa natureza, incluindo tutoriais e cursos de programação."&lt;SEP&gt;"YouTube é uma plataforma de compartilhamento de vídeos onde o guia completo e rápido para usar o VS Code foi publicado."&lt;SEP&gt;"YouTube é uma plataforma de compartilhamento de vídeos onde o vídeo sobre Redes de Computadores foi publicado."&lt;SEP&gt;"O YouTube é uma plataforma de compartilhamento de vídeos onde o vídeo sobre a arquitetura de um computador é hospedado."&lt;SEP&gt;"É uma plataforma de compartilhamento de vídeos que hospeda o vídeo sobre CSS, fornecendo acesso a conteúdo educativo."&lt;SEP&gt;"YouTube é uma plataforma de vídeos online que hospeda conteúdos educacionais, incluindo o vídeo sobre SQL."</data>
+      <data key="d2">chunk-8c0bbef3255fbb152b1719b794fdb097&lt;SEP&gt;chunk-9d603cc5d1ecdf04a3306c1785fbcdb6&lt;SEP&gt;chunk-8b369ce3a09d003ba242d317b3a7b07d&lt;SEP&gt;chunk-23bc518fbbaa0b43fba9ce7ef130baaa&lt;SEP&gt;chunk-b7339fbe52da634d17587903d6d664a4&lt;SEP&gt;chunk-a6bcc5835d0aa84aad787fce8079cea6&lt;SEP&gt;chunk-33184d58d0531b0a7999914ba822f07e&lt;SEP&gt;chunk-9f53da2e8131e8364c5e1aba2fb71785&lt;SEP&gt;chunk-fe064374b236b3b3a87b9349cdbfeb2a&lt;SEP&gt;chunk-4ceebf3d63f2ff7e9c61c5df42a30bf8&lt;SEP&gt;chunk-2997aea3830b31fc72989f73419ddb89&lt;SEP&gt;chunk-af5be104cfb1e95ea6965d72d5a29053&lt;SEP&gt;chunk-7555e1faeb2fcf33bde990c049ebc89e&lt;SEP&gt;chunk-52f3c0750175c20f48f77a45f517c947&lt;SEP&gt;chunk-a063ee70b1978c091dda4c488b0d8c6d&lt;SEP&gt;chunk-36893ee3b823a4ed84e1dee6086931d9&lt;SEP&gt;chunk-6be9cafb72d825b8af3e798b7c9f3607&lt;SEP&gt;chunk-9c2beb037a469807e176c8dae0e69112&lt;SEP&gt;chunk-eb7cc99165297b46f71bf75004a12b18&lt;SEP&gt;chunk-fac250aa5a5c30f3cce6ce9683346c89&lt;SEP&gt;chunk-7b8d091f7e33e973302dc85a3585c6bd&lt;SEP&gt;chunk-60b039461b1bf16a6cbca6f23f418649&lt;SEP&gt;chunk-bfab850d18631bef341385f080952b9b&lt;SEP&gt;chunk-0d37a4cf3ec41c195861dcc0bc0cf6a3&lt;SEP&gt;chunk-21f67e364c493d5e89ddef7332172ff9&lt;SEP&gt;chunk-7bf3df397ab7096bc8a70105b006ea34&lt;SEP&gt;chunk-689f1e3e58b1b94fe133e11c9c469fc4&lt;SEP&gt;chunk-52076c8e756fc9551f8cbf6dfefac8b0</data>
+    </node>
+    <node id="&quot;AULA 01&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Aula 01 é o primeiro vídeo de uma série de aulas sobre LÓGICA DE PROGRAMAÇÃO e ALGORITMOS."</data>
+      <data key="d2">chunk-a6bcc5835d0aa84aad787fce8079cea6</data>
+    </node>
+    <node id="&quot;CURSO DE PROGRAMAÇÃO LINGUAGEM C (PT-PT)&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Curso de Programação Linguagem C (PT-PT) é um curso de programação que aborda a linguagem C, com uma parte específica sobre strings."&lt;SEP&gt;"Curso de Programação Linguagem C (PT-PT) é um curso de programação que aborda a linguagem C."&lt;SEP&gt;"É um curso de programação que aborda a linguagem C, com vídeos que explicam conceitos básicos como tipos de dados e declaração de variáveis."&lt;SEP&gt;"Um curso de programação em linguagem C, disponível no YouTube, que aborda tópicos como tipos de dados, declaração e utilização de variáveis e operações."&lt;SEP&gt;"Um curso de programação em língua portuguesa, focado na linguagem C, oferecido no YouTube."&lt;SEP&gt;"Um curso de programação em linguagem C, com vídeos disponíveis no YouTube, abordando tópicos como condições e Switch Case."&lt;SEP&gt;"Um curso de programação em linguagem C, com uma série de vídeos, incluindo o vídeo 7 (Part 1) - Strings e Funções."</data>
+      <data key="d2">chunk-8c0bbef3255fbb152b1719b794fdb097&lt;SEP&gt;chunk-4ceebf3d63f2ff7e9c61c5df42a30bf8&lt;SEP&gt;chunk-7bf3df397ab7096bc8a70105b006ea34&lt;SEP&gt;chunk-23bc518fbbaa0b43fba9ce7ef130baaa&lt;SEP&gt;chunk-6be9cafb72d825b8af3e798b7c9f3607&lt;SEP&gt;chunk-9c2beb037a469807e176c8dae0e69112&lt;SEP&gt;chunk-eb7cc99165297b46f71bf75004a12b18</data>
+    </node>
+    <node id="&quot;LINGUAGEM C&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Linguagem C é uma linguagem de programação que é o foco do curso."&lt;SEP&gt;"É uma linguagem de programação que é objeto de estudo no curso."&lt;SEP&gt;"Uma linguagem de programação que é o foco do curso."&lt;SEP&gt;"Uma linguagem de programação, objeto de estudo do curso."&lt;SEP&gt;"Uma linguagem de programação utilizada no curso, conhecida por sua eficiência e flexibilidade."&lt;SEP&gt;"Uma linguagem de programação que é o foco do curso."</data>
+      <data key="d2">chunk-4ceebf3d63f2ff7e9c61c5df42a30bf8&lt;SEP&gt;chunk-7bf3df397ab7096bc8a70105b006ea34&lt;SEP&gt;chunk-23bc518fbbaa0b43fba9ce7ef130baaa&lt;SEP&gt;chunk-6be9cafb72d825b8af3e798b7c9f3607&lt;SEP&gt;chunk-9c2beb037a469807e176c8dae0e69112&lt;SEP&gt;chunk-eb7cc99165297b46f71bf75004a12b18</data>
+    </node>
+    <node id="&quot;PT-PT&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"PT-PT refere-se à localização geográfica de Portugal, onde o curso é dirigido."</data>
+      <data key="d2">chunk-6be9cafb72d825b8af3e798b7c9f3607</data>
+    </node>
+    <node id="&quot;CONDIÇÕES / SWITCH CASE&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Tópicos abordados no curso, relacionados à programação em linguagem C."</data>
+      <data key="d2">chunk-9c2beb037a469807e176c8dae0e69112</data>
+    </node>
+    <node id="&quot;MYSQL&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"MySQL é uma empresa de tecnologia que desenvolve e comercializa o sistema de gerenciamento de banco de dados relacional de mesmo nome."</data>
+      <data key="d2">chunk-36893ee3b823a4ed84e1dee6086931d9</data>
+    </node>
+    <node id="&quot;WORKBENCH&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"Workbench é uma ferramenta de desenvolvimento de software que permite aos usuários criar, gerenciar e otimizar bancos de dados."</data>
+      <data key="d2">chunk-36893ee3b823a4ed84e1dee6086931d9</data>
+    </node>
+    <node id="&quot;TUTORIAL&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Tutorial é um evento de treinamento que visa ensinar aos usuários como instalar e configurar o MySQL e Workbench."</data>
+      <data key="d2">chunk-36893ee3b823a4ed84e1dee6086931d9</data>
+    </node>
+    <node id="&quot;CURSO DE SQLITE&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Curso de SQLITE é uma categoria de aprendizado que aborda a instalação do Sqlite no Windows 10."</data>
+      <data key="d2">chunk-0d37a4cf3ec41c195861dcc0bc0cf6a3</data>
+    </node>
+    <node id="&quot;SQLITE&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"Sqlite é uma organização que desenvolve um banco de dados relacional."</data>
+      <data key="d2">chunk-0d37a4cf3ec41c195861dcc0bc0cf6a3</data>
+    </node>
+    <node id="&quot;WINDOWS 10&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"Windows 10 é um sistema operacional desenvolvido pela Microsoft, mencionado como o ambiente de instalação do Sqlite."</data>
+      <data key="d2">chunk-0d37a4cf3ec41c195861dcc0bc0cf6a3</data>
+    </node>
+    <node id="&quot;FIGMA&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"Figma é uma ferramenta de prototipagem e criação de layouts para UI/UX designers, oferecendo recursos para design de interfaces de usuário."</data>
+      <data key="d2">chunk-af5be104cfb1e95ea6965d72d5a29053</data>
+    </node>
+    <node id="&quot;UI/UX DESIGNERS&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"UI/UX designers são profissionais responsáveis por criar interfaces de usuário e experiências de usuário para aplicações e websites."</data>
+      <data key="d2">chunk-af5be104cfb1e95ea6965d72d5a29053</data>
+    </node>
+    <node id="&quot;ANDROID STUDIO&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"Android Studio é uma ferramenta essencial para desenvolvedores de aplicativos Android, utilizada para criar e configurar aplicativos móveis."&lt;SEP&gt;"Android Studio é uma ferramenta oficial para criar aplicações Android, utilizada para construir um app do zero."</data>
+      <data key="d2">chunk-7b8d091f7e33e973302dc85a3585c6bd&lt;SEP&gt;chunk-2997aea3830b31fc72989f73419ddb89</data>
+    </node>
+    <node id="&quot;DESENVOLVEDORES DE APLICATIVOS ANDROID&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Desenvolvedores de aplicativos Android são os profissionais que utilizam o Android Studio para criar aplicativos móveis."</data>
+      <data key="d2">chunk-7b8d091f7e33e973302dc85a3585c6bd</data>
+    </node>
+    <node id="&quot;TUTORIAL DE ANDROID STUDIO&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Tutorial de Android Studio é um evento ou um guia que ajuda os desenvolvedores a aprender a instalar e configurar o Android Studio."</data>
+      <data key="d2">chunk-7b8d091f7e33e973302dc85a3585c6bd</data>
+    </node>
+    <node id="&quot;APLICATIVO&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Aplicativo é a categoria de software que está sendo criado no vídeo."</data>
+      <data key="d2">chunk-2997aea3830b31fc72989f73419ddb89</data>
+    </node>
+    <node id="&quot;MIRO&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"A Miro é uma ferramenta utilizada para criar fluxogramas, apresentações e outros tipos de diagramas de forma fácil e rápida, como mencionado no vídeo disponível em [https://www.youtube.com/](https://www.youtube.com/)."&lt;SEP&gt;"Miro é uma ferramenta de colaboração online que permite às equipes trabalharem juntas de forma remota ou híbrida, oferecendo funcionalidades e benefícios para melhorar a produtividade."</data>
+      <data key="d2">chunk-fe064374b236b3b3a87b9349cdbfeb2a&lt;SEP&gt;chunk-33184d58d0531b0a7999914ba822f07e</data>
+    </node>
+    <node id="&quot;TUTORIAL PARA INICIANTES&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Tutorial para Iniciantes é um evento de treinamento que visa ensinar os usuários a usar o Miro de forma eficaz, cobrindo tópicos como funcionalidades, benefícios e preços."</data>
+      <data key="d2">chunk-33184d58d0531b0a7999914ba822f07e</data>
+    </node>
+    <node id="&quot;EQUIPE REMOTA&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Equipe Remota é uma categoria de usuários que trabalham juntos de forma remota, utilizando ferramentas como o Miro para colaborar e melhorar a produtividade."</data>
+      <data key="d2">chunk-33184d58d0531b0a7999914ba822f07e</data>
+    </node>
+    <node id="&quot;MARKDOWN&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Markdown é uma linguagem de marcação utilizada para escrever documentações, especificações, anotações, artigos e livros."</data>
+      <data key="d2">chunk-52076c8e756fc9551f8cbf6dfefac8b0</data>
+    </node>
+    <node id="&quot;TUTORIAL FÁCIL PARA INICIANTES&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Tutorial Fácil para Iniciantes é um vídeo que aborda a sintaxe básica e fundamental do Markdown."</data>
+      <data key="d2">chunk-52076c8e756fc9551f8cbf6dfefac8b0</data>
+    </node>
+    <node id="&quot;SISTEMAS DIGITAIS&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"Sistemas Digitais é uma entidade que oferece introdução aos sistemas digitais e portas lógicas."</data>
+      <data key="d2">chunk-fac250aa5a5c30f3cce6ce9683346c89</data>
+    </node>
+    <node id="&quot;PORTAS LÓGICAS NOT, AND, OR E BUFFER&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Portas Lógicas NOT, AND, OR e BUFFER são categorias de sistemas digitais que são apresentadas no vídeo."</data>
+      <data key="d2">chunk-fac250aa5a5c30f3cce6ce9683346c89</data>
+    </node>
+    <node id="&quot;FLUXOGRAMAS&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Fluxogramas são uma forma de representar processos e algoritmos de forma gráfica, utilizados em programação estruturada."&lt;SEP&gt;"Os fluxogramas são diagramas que representam processos e são criados com a ajuda do ChatGPT."</data>
+      <data key="d2">chunk-9d603cc5d1ecdf04a3306c1785fbcdb6&lt;SEP&gt;chunk-b7339fbe52da634d17587903d6d664a4</data>
+    </node>
+    <node id="&quot;PROGRAMAÇÃO ESTRUTURADA&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Programação Estruturada é uma abordagem de programação que enfatiza a organização e a estruturação do código, utilizando fluxogramas e outras ferramentas."</data>
+      <data key="d2">chunk-b7339fbe52da634d17587903d6d664a4</data>
+    </node>
+    <node id="&quot;VÍDEO&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"O Vídeo é um evento que apresenta informações sobre o Pseudocódigo, incluindo um exemplo prático."&lt;SEP&gt;"O vídeo é um recurso utilizado para explicar conceitos de fluxogramas e programação estruturada, disponível no YouTube."&lt;SEP&gt;"Vídeo é um evento que ocorre no contexto de um tutorial ou curso de programação, onde o instrutor explica conceitos e demonstra exemplos."&lt;SEP&gt;"O vídeo é um evento que apresenta um guia completo e rápido para usar o VS Code para programar."</data>
+      <data key="d2">chunk-689f1e3e58b1b94fe133e11c9c469fc4&lt;SEP&gt;chunk-bfab850d18631bef341385f080952b9b&lt;SEP&gt;chunk-b7339fbe52da634d17587903d6d664a4&lt;SEP&gt;chunk-9f53da2e8131e8364c5e1aba2fb71785</data>
+    </node>
+    <node id="&quot;FIGURAS USADAS EM FLUXOGRAMAS&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"As figuras usadas em fluxogramas são elementos gráficos que representam diferentes ações e processos, como decisões, loops e sequências."</data>
+      <data key="d2">chunk-b7339fbe52da634d17587903d6d664a4</data>
+    </node>
+    <node id="&quot;AULA I - EXPRESSÕES BOOLEANAS, CIRCUITOS LÓGICOS E TABELA VERDADE&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Aula I é um evento de vídeo que aborda Expressões Booleanas, Circuitos Lógicos e Tabela Verdade, disponível no YouTube."</data>
+      <data key="d2">chunk-21f67e364c493d5e89ddef7332172ff9</data>
+    </node>
+    <node id="&quot;EXPRESSÕES BOOLEANAS&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Expressões Booleanas são um conceito matemático e computacional que é explicado na Aula I."</data>
+      <data key="d2">chunk-21f67e364c493d5e89ddef7332172ff9</data>
+    </node>
+    <node id="&quot;CIRCUITOS LÓGICOS&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Circuitos Lógicos são um conceito eletrônico e computacional que é abordado na Aula I."</data>
+      <data key="d2">chunk-21f67e364c493d5e89ddef7332172ff9</data>
+    </node>
+    <node id="&quot;TABELA VERDADE&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Tabela Verdade é uma ferramenta lógica que é explicada na Aula I."</data>
+      <data key="d2">chunk-21f67e364c493d5e89ddef7332172ff9</data>
+    </node>
+    <node id="&quot;AULA III - SIMPLIFICAÇÃO EXPRESSÕES BOOLEANAS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Aula III - Simplificação Expressões Booleanas é um evento de vídeo sobre Simplificação de Expressões Booleanas, com seis exemplos para explicar como fazer tais simplificações."</data>
+      <data key="d2">chunk-7555e1faeb2fcf33bde990c049ebc89e</data>
+    </node>
+    <node id="&quot;PPTEIRO&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"O PPTeiro é o criador do vídeo que ensina como criar fluxogramas de forma prática e fácil de fazer, conforme descrito no vídeo disponível em [https://www.youtube.com/](https://www.youtube.com/)."</data>
+      <data key="d2">chunk-fe064374b236b3b3a87b9349cdbfeb2a</data>
+    </node>
+    <node id="&quot;POWERPOINT&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"O PowerPoint é um software de apresentações que pode ser complementado com a utilização da Miro para criar fluxogramas e outros tipos de diagramas, como mencionado em [https://www.youtube.com/](https://www.youtube.com/)."</data>
+      <data key="d2">chunk-fe064374b236b3b3a87b9349cdbfeb2a</data>
+    </node>
+    <node id="&quot;CHATGPT&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"O ChatGPT é uma ferramenta de inteligência artificial que pode ajudar a criar fluxogramas de forma eficiente e rápida."</data>
+      <data key="d2">chunk-9d603cc5d1ecdf04a3306c1785fbcdb6</data>
+    </node>
+    <node id="&quot;INTELIGÊNCIA ARTIFICIAL&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"A inteligência artificial é uma tecnologia utilizada pelo ChatGPT para automatizar a criação de fluxogramas."</data>
+      <data key="d2">chunk-9d603cc5d1ecdf04a3306c1785fbcdb6</data>
+    </node>
+    <node id="&quot;PSEUDOCÓDIGO&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"O Pseudocódigo é um conceito utilizado em programação, que se refere a um algoritmo escrito em texto numa linguagem simples."&lt;SEP&gt;"Pseudocódigo é uma forma de representar algoritmos de maneira mais abstrata e legível, utilizando uma linguagem simples."</data>
+      <data key="d2">chunk-bfab850d18631bef341385f080952b9b&lt;SEP&gt;chunk-9f53da2e8131e8364c5e1aba2fb71785</data>
+    </node>
+    <node id="&quot;ALGORITMO&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Algoritmo é um conceito fundamental em programação, que envolve a criação de sequências de passos para resolver problemas."</data>
+      <data key="d2">chunk-9f53da2e8131e8364c5e1aba2fb71785</data>
+    </node>
+    <node id="&quot;ESTRUTURAS DE CONTROLE&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Estruturas de Controle são elementos de programação que permitem controlar o fluxo de execução de um algoritmo, como laços e condicionais."</data>
+      <data key="d2">chunk-9f53da2e8131e8364c5e1aba2fb71785</data>
+    </node>
+    <node id="&quot;LAÇO&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Laço é uma estrutura de controle que permite executar um bloco de código repetidamente enquanto uma condição for verdadeira."</data>
+      <data key="d2">chunk-9f53da2e8131e8364c5e1aba2fb71785</data>
+    </node>
+    <node id="&quot;IF&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"If é uma estrutura de controle que permite executar um bloco de código apenas se uma condição for verdadeira."</data>
+      <data key="d2">chunk-9f53da2e8131e8364c5e1aba2fb71785</data>
+    </node>
+    <node id="&quot;PROGRAMAÇÃO PARA INICIANTES&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Programação para Iniciantes é um tema que aborda os conceitos básicos de programação, destinado a pessoas que estão começando a aprender."</data>
+      <data key="d2">chunk-9f53da2e8131e8364c5e1aba2fb71785</data>
+    </node>
+    <node id="&quot;VS CODE&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"VS Code, também conhecido como Visual Studio Code, é uma plataforma de desenvolvimento de software."</data>
+      <data key="d2">chunk-689f1e3e58b1b94fe133e11c9c469fc4</data>
+    </node>
+    <node id="&quot;GUIA COMPLETO E RÁPIDO&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"O guia completo e rápido é uma categoria de recursos que visa ajudar os usuários a aprender a usar o VS Code de forma eficaz."</data>
+      <data key="d2">chunk-689f1e3e58b1b94fe133e11c9c469fc4</data>
+    </node>
+    <node id="&quot;REDES DE COMPUTADORES&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Redes de Computadores é uma área de estudo que aborda a comunicação e a interconexão de dispositivos computacionais, como explicado no vídeo."</data>
+      <data key="d2">chunk-60b039461b1bf16a6cbca6f23f418649</data>
+    </node>
+    <node id="&quot;VÍDEO SOBRE REDES DE COMPUTADORES&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"O vídeo sobre Redes de Computadores é um evento de aprendizado que oferece uma nova perspectiva sobre o assunto."</data>
+      <data key="d2">chunk-60b039461b1bf16a6cbca6f23f418649</data>
+    </node>
+    <node id="&quot;ALUNOS INICIANTES&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"Alunos iniciantes são as pessoas que estão começando a aprender sobre Redes de Computadores e são o público-alvo do vídeo."</data>
+      <data key="d2">chunk-60b039461b1bf16a6cbca6f23f418649</data>
+    </node>
+    <node id="&quot;COMPUTADOR&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"O computador é uma entidade que é montada e integrada com suas partes e o usuário, como explicado no vídeo."</data>
+      <data key="d2">chunk-8b369ce3a09d003ba242d317b3a7b07d</data>
+    </node>
+    <node id="&quot;USUÁRIO&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"O usuário é a entidade que interage com o computador e é afetada pela sua arquitetura e integração."</data>
+      <data key="d2">chunk-8b369ce3a09d003ba242d317b3a7b07d</data>
+    </node>
+    <node id="&quot;FUNDAMENTOS DE INTERNET E WEB&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"É um curso ou plataforma de ensino que aborda tópicos relacionados à Internet e Web, incluindo CSS."</data>
+      <data key="d2">chunk-a063ee70b1978c091dda4c488b0d8c6d</data>
+    </node>
+    <node id="&quot;CSS&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"É uma linguagem de estilo que permite controlar a apresentação de documentos HTML, com vantagens e desvantagens específicas."</data>
+      <data key="d2">chunk-a063ee70b1978c091dda4c488b0d8c6d</data>
+    </node>
+    <node id="&quot;CASCADING STYLE SHEETS&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"É o nome completo da linguagem CSS, que é utilizada para criar estilos e layouts para páginas web."</data>
+      <data key="d2">chunk-a063ee70b1978c091dda4c488b0d8c6d</data>
+    </node>
+    <node id="&quot;SQL&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"SQL é a linguagem para se comunicar com o banco de dados relacionais, servindo para extrair, atualizar e inserir dados."</data>
+      <data key="d2">chunk-52f3c0750175c20f48f77a45f517c947</data>
+    </node>
+    <node id="&quot;BANCO DE DADOS RELACIONAL&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Banco de Dados Relacional é um tipo de banco de dados organizado em forma de tabelas, cada tabela representando uma entidade."</data>
+      <data key="d2">chunk-52f3c0750175c20f48f77a45f517c947</data>
+    </node>
+    <node id="&quot;TABELA DE CLIENTES&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Tabela de Clientes é uma tabela que armazena registros de clientes, incluindo informações como nome, sobrenome e data de nascimento."</data>
+      <data key="d2">chunk-52f3c0750175c20f48f77a45f517c947</data>
+    </node>
+    <node id="&quot;LOJA VIRTUAL&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"Loja Virtual é um exemplo de aplicação que pode utilizar SQL para gerenciar dados de clientes e transações."</data>
+      <data key="d2">chunk-52f3c0750175c20f48f77a45f517c947</data>
+    </node>
+    <node id="&quot;MODELAGEM DE DADOS&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Modelagem de Dados é um conceito que envolve a criação de modelos para organizar e estruturar dados, incluindo o Modelo Relacional, entidades, atributos e relacionamentos."</data>
+      <data key="d2">chunk-039cd6de869c80b53a14602b18e79ee8</data>
+    </node>
+    <node id="&quot;MODELO RELACIONAL&quot;">
+      <data key="d0">"CONCEPT"</data>
+      <data key="d1">"Modelo Relacional é um tipo de modelo de dados que organiza os dados em tabelas com linhas e colunas, utilizando chaves primárias e estrangeiras para estabelecer relacionamentos."</data>
+      <data key="d2">chunk-039cd6de869c80b53a14602b18e79ee8</data>
+    </node>
+    <node id="&quot;ENTIDADES&quot;">
+      <data key="d0">"CONCEPT"</data>
+      <data key="d1">"Entidades são objetos ou conceitos que têm existência própria e são representados no modelo de dados, possuindo atributos e relacionamentos."</data>
+      <data key="d2">chunk-039cd6de869c80b53a14602b18e79ee8</data>
+    </node>
+    <node id="&quot;ATRIBUTOS&quot;">
+      <data key="d0">"CONCEPT"</data>
+      <data key="d1">"Atributos são características ou propriedades das entidades, que são utilizadas para descrever e distinguir as entidades."</data>
+      <data key="d2">chunk-039cd6de869c80b53a14602b18e79ee8</data>
+    </node>
+    <node id="&quot;RELACIONAMENTOS&quot;">
+      <data key="d0">"CONCEPT"</data>
+      <data key="d1">"Relacionamentos são conexões entre entidades, que podem ser de diferentes tipos, como um-para-um, um-para-muitos ou muitos-para-muitos."</data>
+      <data key="d2">chunk-039cd6de869c80b53a14602b18e79ee8</data>
+    </node>
+    <node id="&quot;CHAVE PRIMÁRIA&quot;">
+      <data key="d0">"CONCEPT"</data>
+      <data key="d1">"Chave Primária é um atributo ou conjunto de atributos que identifica de forma única cada registro em uma tabela."</data>
+      <data key="d2">chunk-039cd6de869c80b53a14602b18e79ee8</data>
+    </node>
+    <node id="&quot;CHAVE ESTRANGEIRA&quot;">
+      <data key="d0">"CONCEPT"</data>
+      <data key="d1">"Chave Estrangeira é um atributo ou conjunto de atributos que estabelece um relacionamento entre duas tabelas, referenciando a chave primária de outra tabela."</data>
+      <data key="d2">chunk-039cd6de869c80b53a14602b18e79ee8</data>
+    </node>
+    <node id="&quot;MER&quot;">
+      <data key="d0">"CONCEPT"</data>
+      <data key="d1">"MER é um modelo de dados que representa as entidades, atributos e relacionamentos de um sistema de informações."</data>
+      <data key="d2">chunk-039cd6de869c80b53a14602b18e79ee8</data>
+    </node>
+    <node id="&quot;DER&quot;">
+      <data key="d0">"CONCEPT"</data>
+      <data key="d1">"DER é um modelo de dados que representa as entidades, atributos e relacionamentos de um sistema de informações, utilizando um diagrama de entidade-relacionamento."</data>
+      <data key="d2">chunk-039cd6de869c80b53a14602b18e79ee8</data>
+    </node>
+    <node id="&quot;MODELOS HISTÓRICOS&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Modelos Históricos são tipos de modelos de dados que foram utilizados no passado, como o modelo hierárquico e o modelo em rede."</data>
+      <data key="d2">chunk-039cd6de869c80b53a14602b18e79ee8</data>
+    </node>
+    <node id="&quot;MODELO HIERÁRQUICO&quot;">
+      <data key="d0">"CONCEPT"</data>
+      <data key="d1">"Modelo Hierárquico é um tipo de modelo de dados que organiza os dados em uma estrutura hierárquica, com registros relacionados por meio de uma estrutura de árvore."</data>
+      <data key="d2">chunk-039cd6de869c80b53a14602b18e79ee8</data>
+    </node>
+    <node id="&quot;MODELO EM REDE&quot;">
+      <data key="d0">"CONCEPT"</data>
+      <data key="d1">"Modelo em Rede é um tipo de modelo de dados que organiza os dados em uma estrutura de rede, com registros relacionados por meio de uma estrutura de grafos."</data>
+      <data key="d2">chunk-039cd6de869c80b53a14602b18e79ee8</data>
+    </node>
+    <node id="&quot;LINGUAGEM C LIVRO&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Um livro que oferece uma introdução abrangente à linguagem de programação C, cobrindo desde conceitos básicos até tópicos avançados."</data>
+      <data key="d2">chunk-c09cd5b8d52153931d2cbea9ef97bc22</data>
+    </node>
+    <node id="&quot;LUIS DAMAS&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"O autor do livro 'Linguagem C Livro', que oferece uma introdução abrangente à linguagem de programação C."</data>
+      <data key="d2">chunk-c09cd5b8d52153931d2cbea9ef97bc22</data>
+    </node>
+    <node id="&quot;BERTRAND&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"Bertrand é a editora do livro 'Aprenda a Programar com C#'."&lt;SEP&gt;"Uma editora ou loja online que vende o livro 'Linguagem C Livro' de Luis Damas."</data>
+      <data key="d2">chunk-c09cd5b8d52153931d2cbea9ef97bc22&lt;SEP&gt;chunk-33dfa99d830e31e4f7d8fdcdf62effe1</data>
+    </node>
+    <node id="&quot;PORTUGAL&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"O livro 'Aprenda a Programar com C#' está disponível em Portugal, através do site da Bertrand."&lt;SEP&gt;"O país onde a editora ou loja online Bertrand está localizada, como indicado pelo domínio '.pt' no endereço da página web."</data>
+      <data key="d2">chunk-c09cd5b8d52153931d2cbea9ef97bc22&lt;SEP&gt;chunk-33dfa99d830e31e4f7d8fdcdf62effe1</data>
+    </node>
+    <node id="&quot;APRENDA A PROGRAMAR COM C#&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"Este livro é destinado a iniciantes que desejam aprender a programar utilizando a linguagem C#."</data>
+      <data key="d2">chunk-33dfa99d830e31e4f7d8fdcdf62effe1</data>
+    </node>
+    <node id="&quot;ANTONIO TRIGO&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"Antonio Trigo é o autor do livro 'Aprenda a Programar com C#'."</data>
+      <data key="d2">chunk-33dfa99d830e31e4f7d8fdcdf62effe1</data>
+    </node>
+    <node id="&quot;C#&quot;">
+      <data key="d0">"CATEGORY"</data>
+      <data key="d1">"C# é a linguagem de programação utilizada no livro 'Aprenda a Programar com C#'."</data>
+      <data key="d2">chunk-33dfa99d830e31e4f7d8fdcdf62effe1</data>
+    </node>
+    <edge source="&quot;LÓGICA DE PROGRAMAÇÃO&quot;" target="&quot;ALGORITMOS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"LÓGICA DE PROGRAMAÇÃO e ALGORITMOS estão relacionados, pois a lógica de programação é fundamental para a criação de algoritmos."</data>
+      <data key="d5">"conceitos relacionados, programação"</data>
+      <data key="d6">chunk-a6bcc5835d0aa84aad787fce8079cea6</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;AULA 01&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"A aula sobre LÓGICA DE PROGRAMAÇÃO e ALGORITMOS está disponível no YouTube."</data>
+      <data key="d5">"plataforma de compartilhamento, educação"</data>
+      <data key="d6">chunk-a6bcc5835d0aa84aad787fce8079cea6</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;CURSO DE PROGRAMAÇÃO LINGUAGEM C (PT-PT)&quot;">
+      <data key="d3">56.0</data>
+      <data key="d4">"O curso de programação Linguagem C (PT-PT) é hospedado na plataforma YouTube."&lt;SEP&gt;"O curso de programação é hospedado na plataforma YouTube, que é uma organização que fornece serviços de compartilhamento de vídeos."&lt;SEP&gt;"O curso de programação em linguagem C está disponível no YouTube."&lt;SEP&gt;"O curso é hospedado na plataforma YouTube, indicando uma parceria ou utilização da plataforma para compartilhamento de conteúdo."&lt;SEP&gt;"O curso de programação em linguagem C é hospedado no YouTube, indicando uma parceria ou utilização da plataforma para compartilhar conteúdo."&lt;SEP&gt;"O curso de programação é hospedado no YouTube, e o link do vídeo é fornecido.""&lt;SEP&gt;"O curso de programação está hospedado no YouTube, o que indica uma relação de hospedagem e compartilhamento de conteúdo."</data>
+      <data key="d5">"compartilhamento de conteúdo, educação online"&lt;SEP&gt;"compartilhamento de conteúdo, hospedagem"&lt;SEP&gt;"hospedagem de vídeo, compartilhamento de conhecimento"&lt;SEP&gt;"hospedagem, compartilhamento de conteúdo"&lt;SEP&gt;"hospedagem, compartilhamento de vídeos"&lt;SEP&gt;"parceria, compartilhamento de conteúdo"</data>
+      <data key="d6">chunk-8c0bbef3255fbb152b1719b794fdb097&lt;SEP&gt;chunk-4ceebf3d63f2ff7e9c61c5df42a30bf8&lt;SEP&gt;chunk-7bf3df397ab7096bc8a70105b006ea34&lt;SEP&gt;chunk-23bc518fbbaa0b43fba9ce7ef130baaa&lt;SEP&gt;chunk-6be9cafb72d825b8af3e798b7c9f3607&lt;SEP&gt;chunk-9c2beb037a469807e176c8dae0e69112&lt;SEP&gt;chunk-eb7cc99165297b46f71bf75004a12b18</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;TUTORIAL&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"O YouTube é a plataforma que hospeda o tutorial de instalação do MySQL e Workbench, permitindo que os usuários acessem e aprendam com o conteúdo."</data>
+      <data key="d5">"compartilhamento de conhecimento, educação"</data>
+      <data key="d6">chunk-36893ee3b823a4ed84e1dee6086931d9</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;CURSO DE SQLITE&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"O tutorial do Curso de SQLITE está hospedado no YouTube, mostrando uma relação de compartilhamento de conteúdo."</data>
+      <data key="d5">"compartilhamento, aprendizado"</data>
+      <data key="d6">chunk-0d37a4cf3ec41c195861dcc0bc0cf6a3</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;FIGMA&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"O YouTube hospeda um tutorial de como usar o Figma, fornecendo uma fonte de aprendizado para os designers."</data>
+      <data key="d5">"tutorial, aprendizado"</data>
+      <data key="d6">chunk-af5be104cfb1e95ea6965d72d5a29053</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;TUTORIAL DE ANDROID STUDIO&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"O tutorial de Android Studio está hospedado na plataforma YouTube, permitindo que os desenvolvedores acessem e aprendam a utilizar a ferramenta."</data>
+      <data key="d5">"plataforma de compartilhamento, tutorial"</data>
+      <data key="d6">chunk-7b8d091f7e33e973302dc85a3585c6bd</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;ANDROID STUDIO&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"O YouTube é a plataforma onde o vídeo sobre como criar uma aplicação utilizando o Android Studio está disponível, ligando a plataforma ao conteúdo sobre a ferramenta."</data>
+      <data key="d5">"compartilhamento de conhecimento, desenvolvimento de aplicativos"</data>
+      <data key="d6">chunk-2997aea3830b31fc72989f73419ddb89</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;MIRO&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"O Miro é apresentado em um tutorial no YouTube, que fornece informações e recursos para os usuários aprenderem a usar a ferramenta."</data>
+      <data key="d5">"colaboração, recursos online"</data>
+      <data key="d6">chunk-33184d58d0531b0a7999914ba822f07e</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;MARKDOWN&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"O Markdown é apresentado em um vídeo no YouTube, indicando a relação entre a linguagem de marcação e a plataforma de compartilhamento de vídeos."</data>
+      <data key="d5">"compartilhamento de conhecimento, tecnologia"</data>
+      <data key="d6">chunk-52076c8e756fc9551f8cbf6dfefac8b0</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;SISTEMAS DIGITAIS&quot;">
+      <data key="d3">6.0</data>
+      <data key="d4">"YouTube hospeda o vídeo sobre sistemas digitais."</data>
+      <data key="d5">"hospedagem de vídeo, sistemas digitais"</data>
+      <data key="d6">chunk-fac250aa5a5c30f3cce6ce9683346c89</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;VÍDEO&quot;">
+      <data key="d3">30.0</data>
+      <data key="d4">"O Vídeo está hospedado na plataforma YouTube, que é uma organização que fornece serviços de compartilhamento de vídeos."&lt;SEP&gt;"O vídeo sobre fluxogramas e programação estruturada está hospedado no YouTube, que é uma plataforma de compartilhamento de vídeos."&lt;SEP&gt;"YouTube e Vídeo estão relacionados, pois o YouTube é uma plataforma que hospeda vídeos de diversa natureza, incluindo tutoriais e cursos de programação."||"plataforma, hospedagem"&lt;SEP&gt;"O vídeo foi publicado no YouTube, mostrando a relação entre a plataforma de compartilhamento de vídeos e o evento de apresentação do guia."</data>
+      <data key="d5">"compartilhamento, hospedagem"&lt;SEP&gt;"hospedagem, compartilhamento"&lt;SEP&gt;"publicação, compartilhamento de conteúdo"&lt;SEP&gt;6</data>
+      <data key="d6">chunk-689f1e3e58b1b94fe133e11c9c469fc4&lt;SEP&gt;chunk-bfab850d18631bef341385f080952b9b&lt;SEP&gt;chunk-b7339fbe52da634d17587903d6d664a4&lt;SEP&gt;chunk-9f53da2e8131e8364c5e1aba2fb71785</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;AULA I - EXPRESSÕES BOOLEANAS, CIRCUITOS LÓGICOS E TABELA VERDADE&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"A Aula I está disponível no YouTube."</data>
+      <data key="d5">"disponibilidade, plataforma de compartilhamento de vídeos"</data>
+      <data key="d6">chunk-21f67e364c493d5e89ddef7332172ff9</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;AULA III - SIMPLIFICAÇÃO EXPRESSÕES BOOLEANAS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"O evento 'Aula III - Simplificação Expressões Booleanas' foi publicado na plataforma YouTube."</data>
+      <data key="d5">"publicação, compartilhamento de vídeo"</data>
+      <data key="d6">chunk-7555e1faeb2fcf33bde990c049ebc89e</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;PPTEIRO&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"O PPTeiro publicou o vídeo sobre como criar fluxogramas no YouTube, conforme link disponível em [https://www.youtube.com/](https://www.youtube.com/)."</data>
+      <data key="d5">"plataforma, compartilhamento de vídeo"</data>
+      <data key="d6">chunk-fe064374b236b3b3a87b9349cdbfeb2a</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;CHATGPT&quot;">
+      <data key="d3">6.0</data>
+      <data key="d4">"O ChatGPT é apresentado em um vídeo no YouTube."</data>
+      <data key="d5">"publicidade, vídeo"</data>
+      <data key="d6">chunk-9d603cc5d1ecdf04a3306c1785fbcdb6</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;VS CODE&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"O guia completo e rápido para usar o VS Code foi publicado no YouTube, indicando uma relação entre a plataforma de desenvolvimento e a plataforma de compartilhamento de vídeos."</data>
+      <data key="d5">"parceria, compartilhamento de conhecimento"</data>
+      <data key="d6">chunk-689f1e3e58b1b94fe133e11c9c469fc4</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;VÍDEO SOBRE REDES DE COMPUTADORES&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"O vídeo sobre Redes de Computadores foi publicado na plataforma YouTube."</data>
+      <data key="d5">"publicação, compartilhamento"</data>
+      <data key="d6">chunk-60b039461b1bf16a6cbca6f23f418649</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;COMPUTADOR&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"O computador é o tema principal do vídeo hospedado no YouTube, que explica como ele é montado e integrado."</data>
+      <data key="d5">"vídeo, compartilhamento de conhecimento"</data>
+      <data key="d6">chunk-8b369ce3a09d003ba242d317b3a7b07d</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;FUNDAMENTOS DE INTERNET E WEB&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"A plataforma YouTube hospeda o vídeo do curso ou plataforma Fundamentos de Internet e Web, permitindo que os usuários acessem o conteúdo."</data>
+      <data key="d5">"compartilhamento, educação"</data>
+      <data key="d6">chunk-a063ee70b1978c091dda4c488b0d8c6d</data>
+    </edge>
+    <edge source="&quot;YOUTUBE&quot;" target="&quot;SQL&quot;">
+      <data key="d3">6.0</data>
+      <data key="d4">"O vídeo sobre SQL está hospedado no YouTube, proporcionando uma plataforma para compartilhar conhecimentos sobre a linguagem."</data>
+      <data key="d5">"plataforma de compartilhamento, educação"</data>
+      <data key="d6">chunk-52f3c0750175c20f48f77a45f517c947</data>
+    </edge>
+    <edge source="&quot;CURSO DE PROGRAMAÇÃO LINGUAGEM C (PT-PT)&quot;" target="&quot;LINGUAGEM C&quot;">
+      <data key="d3">45.0</data>
+      <data key="d4">"A Linguagem C é o foco do curso de programação, que visa ensinar os conceitos e habilidades necessários para programar em C."&lt;SEP&gt;"A Linguagem C é o objeto de estudo do curso de programação."&lt;SEP&gt;"O curso de programação em linguagem C aborda tópicos relacionados à linguagem C."&lt;SEP&gt;"A Linguagem C é o objeto de estudo do curso, indicando uma relação de tema e conteúdo."&lt;SEP&gt;"O curso é sobre a linguagem C, e visa ensinar os conceitos e habilidades necessárias para programar nessa linguagem.""</data>
+      <data key="d5">"conteúdo, tema"&lt;SEP&gt;"educação, programação"&lt;SEP&gt;"ensino, programação"&lt;SEP&gt;"estudo, programação"&lt;SEP&gt;"foco do curso, habilidades de programação"</data>
+      <data key="d6">chunk-4ceebf3d63f2ff7e9c61c5df42a30bf8&lt;SEP&gt;chunk-7bf3df397ab7096bc8a70105b006ea34&lt;SEP&gt;chunk-23bc518fbbaa0b43fba9ce7ef130baaa&lt;SEP&gt;chunk-6be9cafb72d825b8af3e798b7c9f3607&lt;SEP&gt;chunk-eb7cc99165297b46f71bf75004a12b18</data>
+    </edge>
+    <edge source="&quot;CURSO DE PROGRAMAÇÃO LINGUAGEM C (PT-PT)&quot;" target="&quot;PT-PT&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"O curso de programação é dirigido à localização geográfica de Portugal, o que sugere que o curso é adaptado às necessidades e preferências dos estudantes portugueses."</data>
+      <data key="d5">"localização geográfica, adaptação ao público"</data>
+      <data key="d6">chunk-6be9cafb72d825b8af3e798b7c9f3607</data>
+    </edge>
+    <edge source="&quot;LINGUAGEM C&quot;" target="&quot;CONDIÇÕES / SWITCH CASE&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"A Linguagem C é a base para os tópicos de Condições e Switch Case, demonstrando uma relação entre a linguagem e os conceitos programáticos."</data>
+      <data key="d5">"relação linguagem-conceito, programação"</data>
+      <data key="d6">chunk-9c2beb037a469807e176c8dae0e69112</data>
+    </edge>
+    <edge source="&quot;MYSQL&quot;" target="&quot;WORKBENCH&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"O MySQL e o Workbench são ferramentas relacionadas, pois o Workbench é uma ferramenta de desenvolvimento de software que pode ser usada para gerenciar bancos de dados MySQL."</data>
+      <data key="d5">"tecnologia, desenvolvimento de software"</data>
+      <data key="d6">chunk-36893ee3b823a4ed84e1dee6086931d9</data>
+    </edge>
+    <edge source="&quot;MYSQL&quot;" target="&quot;TUTORIAL&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"O MySQL é o tema principal do tutorial, que visa ensinar aos usuários como instalar e configurar o sistema de gerenciamento de banco de dados."</data>
+      <data key="d5">"treinamento, configuração"</data>
+      <data key="d6">chunk-36893ee3b823a4ed84e1dee6086931d9</data>
+    </edge>
+    <edge source="&quot;CURSO DE SQLITE&quot;" target="&quot;SQLITE&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"O Curso de SQLITE está relacionado ao Sqlite, pois aborda a instalação do mesmo no Windows 10."</data>
+      <data key="d5">"aprendizado, instalação"</data>
+      <data key="d6">chunk-0d37a4cf3ec41c195861dcc0bc0cf6a3</data>
+    </edge>
+    <edge source="&quot;SQLITE&quot;" target="&quot;WINDOWS 10&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"O Sqlite é instalado no Windows 10, indicando uma relação de compatibilidade entre os dois."</data>
+      <data key="d5">"compatibilidade, instalação"</data>
+      <data key="d6">chunk-0d37a4cf3ec41c195861dcc0bc0cf6a3</data>
+    </edge>
+    <edge source="&quot;FIGMA&quot;" target="&quot;UI/UX DESIGNERS&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"O Figma é uma ferramenta utilizada por UI/UX designers para criar protótipos e layouts de interfaces de usuário."</data>
+      <data key="d5">"ferramenta, design de interface"</data>
+      <data key="d6">chunk-af5be104cfb1e95ea6965d72d5a29053</data>
+    </edge>
+    <edge source="&quot;ANDROID STUDIO&quot;" target="&quot;DESENVOLVEDORES DE APLICATIVOS ANDROID&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"O Android Studio é uma ferramenta utilizada por desenvolvedores de aplicativos Android para criar e configurar aplicativos móveis."</data>
+      <data key="d5">"ferramenta, desenvolvimento de aplicativos"</data>
+      <data key="d6">chunk-7b8d091f7e33e973302dc85a3585c6bd</data>
+    </edge>
+    <edge source="&quot;ANDROID STUDIO&quot;" target="&quot;APLICATIVO&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"O Android Studio é utilizado para criar um aplicativo do zero, estabelecendo uma relação direta entre a ferramenta e o produto final."</data>
+      <data key="d5">"desenvolvimento de aplicativos, criação de software"</data>
+      <data key="d6">chunk-2997aea3830b31fc72989f73419ddb89</data>
+    </edge>
+    <edge source="&quot;DESENVOLVEDORES DE APLICATIVOS ANDROID&quot;" target="&quot;TUTORIAL DE ANDROID STUDIO&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"Os desenvolvedores de aplicativos Android podem aprender a instalar e configurar o Android Studio através do tutorial disponível no YouTube."</data>
+      <data key="d5">"aprendizado, configuração de ferramentas"</data>
+      <data key="d6">chunk-7b8d091f7e33e973302dc85a3585c6bd</data>
+    </edge>
+    <edge source="&quot;MIRO&quot;" target="&quot;TUTORIAL PARA INICIANTES&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"O Tutorial para Iniciantes é um evento que visa ensinar os usuários a usar o Miro, destacando suas funcionalidades e benefícios."</data>
+      <data key="d5">"treinamento, produtividade"</data>
+      <data key="d6">chunk-33184d58d0531b0a7999914ba822f07e</data>
+    </edge>
+    <edge source="&quot;MIRO&quot;" target="&quot;EQUIPE REMOTA&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"A Equipe Remota é uma categoria de usuários que pode se beneficiar do uso do Miro, melhorando a colaboração e a produtividade em ambientes de trabalho remoto."</data>
+      <data key="d5">"colaboração, produtividade"</data>
+      <data key="d6">chunk-33184d58d0531b0a7999914ba822f07e</data>
+    </edge>
+    <edge source="&quot;MIRO&quot;" target="&quot;PPTEIRO&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"O PPTeiro utiliza a Miro para criar fluxogramas e ensinar os espectadores como fazer isso de forma prática e fácil, conforme vídeo disponível em [https://www.youtube.com/](https://www.youtube.com/)."</data>
+      <data key="d5">"tutorial, ferramenta"</data>
+      <data key="d6">chunk-fe064374b236b3b3a87b9349cdbfeb2a</data>
+    </edge>
+    <edge source="&quot;MIRO&quot;" target="&quot;POWERPOINT&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"A Miro pode ser utilizada para complementar o PowerPoint na criação de apresentações, conforme mencionado em [https://www.youtube.com/](https://www.youtube.com/)."</data>
+      <data key="d5">"ferramentas, apresentações"</data>
+      <data key="d6">chunk-fe064374b236b3b3a87b9349cdbfeb2a</data>
+    </edge>
+    <edge source="&quot;MARKDOWN&quot;" target="&quot;TUTORIAL FÁCIL PARA INICIANTES&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"O Tutorial Fácil para Iniciantes é um recurso que ajuda a aprender sobre o Markdown, estabelecendo uma relação entre o evento e a categoria."</data>
+      <data key="d5">"aprendizado, tecnologia"</data>
+      <data key="d6">chunk-52076c8e756fc9551f8cbf6dfefac8b0</data>
+    </edge>
+    <edge source="&quot;SISTEMAS DIGITAIS&quot;" target="&quot;PORTAS LÓGICAS NOT, AND, OR E BUFFER&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Sistemas Digitais apresenta as Portas Lógicas NOT, AND, OR e BUFFER no vídeo."</data>
+      <data key="d5">"sistemas digitais, portas lógicas"</data>
+      <data key="d6">chunk-fac250aa5a5c30f3cce6ce9683346c89</data>
+    </edge>
+    <edge source="&quot;FLUXOGRAMAS&quot;" target="&quot;PROGRAMAÇÃO ESTRUTURADA&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Os fluxogramas são uma ferramenta fundamental na programação estruturada, pois ajudam a representar e organizar o código de forma clara e eficiente."</data>
+      <data key="d5">"programação, estruturação"</data>
+      <data key="d6">chunk-b7339fbe52da634d17587903d6d664a4</data>
+    </edge>
+    <edge source="&quot;FLUXOGRAMAS&quot;" target="&quot;FIGURAS USADAS EM FLUXOGRAMAS&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"As figuras usadas em fluxogramas são elementos essenciais para a representação gráfica de processos e algoritmos em fluxogramas."</data>
+      <data key="d5">"representação, elementos gráficos"</data>
+      <data key="d6">chunk-b7339fbe52da634d17587903d6d664a4</data>
+    </edge>
+    <edge source="&quot;FLUXOGRAMAS&quot;" target="&quot;INTELIGÊNCIA ARTIFICIAL&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"A inteligência artificial é usada para criar fluxogramas de forma eficiente."</data>
+      <data key="d5">"tecnologia, criação"</data>
+      <data key="d6">chunk-9d603cc5d1ecdf04a3306c1785fbcdb6</data>
+    </edge>
+    <edge source="&quot;VÍDEO&quot;" target="&quot;PSEUDOCÓDIGO&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"O Pseudocódigo é apresentado no Vídeo como um conceito importante em programação."</data>
+      <data key="d5">"apresentação, conceito"</data>
+      <data key="d6">chunk-bfab850d18631bef341385f080952b9b</data>
+    </edge>
+    <edge source="&quot;VÍDEO&quot;" target="&quot;PROGRAMAÇÃO PARA INICIANTES&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"Programação para Iniciantes e Vídeo estão relacionados, pois o vídeo é um evento que ocorre no contexto de um tutorial ou curso de programação para iniciantes."||"tutorial, curso"</data>
+      <data key="d5">7</data>
+      <data key="d6">chunk-9f53da2e8131e8364c5e1aba2fb71785</data>
+    </edge>
+    <edge source="&quot;EXPRESSÕES BOOLEANAS&quot;" target="&quot;CIRCUITOS LÓGICOS&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Expressões Booleanas e Circuitos Lógicos são conceitos relacionados que são abordados na Aula I."</data>
+      <data key="d5">"conceitos relacionados, lógica computacional"</data>
+      <data key="d6">chunk-21f67e364c493d5e89ddef7332172ff9</data>
+    </edge>
+    <edge source="&quot;EXPRESSÕES BOOLEANAS&quot;" target="&quot;TABELA VERDADE&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Tabela Verdade é uma ferramenta utilizada para avaliar Expressões Booleanas."</data>
+      <data key="d5">"ferramenta lógica, avaliação de expressões"</data>
+      <data key="d6">chunk-21f67e364c493d5e89ddef7332172ff9</data>
+    </edge>
+    <edge source="&quot;CHATGPT&quot;" target="&quot;INTELIGÊNCIA ARTIFICIAL&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"O ChatGPT utiliza inteligência artificial para automatizar a criação de fluxogramas."</data>
+      <data key="d5">"tecnologia, automação"</data>
+      <data key="d6">chunk-9d603cc5d1ecdf04a3306c1785fbcdb6</data>
+    </edge>
+    <edge source="&quot;PSEUDOCÓDIGO&quot;" target="&quot;ALGORITMO&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Algoritmo e Pseudocódigo estão relacionados, pois o pseudocódigo é uma forma de representar algoritmos de maneira mais abstrata e legível."||"representação, abstração"</data>
+      <data key="d5">8</data>
+      <data key="d6">chunk-9f53da2e8131e8364c5e1aba2fb71785</data>
+    </edge>
+    <edge source="&quot;ESTRUTURAS DE CONTROLE&quot;" target="&quot;LAÇO&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Estruturas de Controle e Laço estão relacionados, pois o laço é uma estrutura de controle que permite executar um bloco de código repetidamente."||"controle, repetição"</data>
+      <data key="d5">9</data>
+      <data key="d6">chunk-9f53da2e8131e8364c5e1aba2fb71785</data>
+    </edge>
+    <edge source="&quot;VS CODE&quot;" target="&quot;GUIA COMPLETO E RÁPIDO&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"O guia completo e rápido foi criado para ajudar os usuários a aprender a usar o VS Code, indicando uma relação entre a plataforma de desenvolvimento e a categoria de recursos."</data>
+      <data key="d5">"suporte, aprendizado"</data>
+      <data key="d6">chunk-689f1e3e58b1b94fe133e11c9c469fc4</data>
+    </edge>
+    <edge source="&quot;REDES DE COMPUTADORES&quot;" target="&quot;VÍDEO SOBRE REDES DE COMPUTADORES&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"O vídeo sobre Redes de Computadores é uma forma de aprender sobre a categoria de Redes de Computadores."</data>
+      <data key="d5">"aprendizado, educação"</data>
+      <data key="d6">chunk-60b039461b1bf16a6cbca6f23f418649</data>
+    </edge>
+    <edge source="&quot;VÍDEO SOBRE REDES DE COMPUTADORES&quot;" target="&quot;ALUNOS INICIANTES&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"Os alunos iniciantes são o público-alvo do vídeo sobre Redes de Computadores."</data>
+      <data key="d5">"aprendizado, público-alvo"</data>
+      <data key="d6">chunk-60b039461b1bf16a6cbca6f23f418649</data>
+    </edge>
+    <edge source="&quot;COMPUTADOR&quot;" target="&quot;USUÁRIO&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"O usuário é a entidade que interage com o computador e é afetada pela sua arquitetura e integração."</data>
+      <data key="d5">"interação, uso"</data>
+      <data key="d6">chunk-8b369ce3a09d003ba242d317b3a7b07d</data>
+    </edge>
+    <edge source="&quot;FUNDAMENTOS DE INTERNET E WEB&quot;" target="&quot;CSS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"O curso ou plataforma Fundamentos de Internet e Web aborda o tópico de CSS, fornecendo informações sobre suas vantagens e desvantagens."</data>
+      <data key="d5">"educação, tecnologia"</data>
+      <data key="d6">chunk-a063ee70b1978c091dda4c488b0d8c6d</data>
+    </edge>
+    <edge source="&quot;CSS&quot;" target="&quot;CASCADING STYLE SHEETS&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"CSS é o acrônimo para Cascading Style Sheets, que é a linguagem de estilo em si, com suas próprias regras e exemplos práticos."</data>
+      <data key="d5">"tecnologia, padrões"</data>
+      <data key="d6">chunk-a063ee70b1978c091dda4c488b0d8c6d</data>
+    </edge>
+    <edge source="&quot;SQL&quot;" target="&quot;BANCO DE DADOS RELACIONAL&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"SQL é a linguagem utilizada para se comunicar com o Banco de Dados Relacional."</data>
+      <data key="d5">"linguagem de consulta, banco de dados"</data>
+      <data key="d6">chunk-52f3c0750175c20f48f77a45f517c947</data>
+    </edge>
+    <edge source="&quot;SQL&quot;" target="&quot;LOJA VIRTUAL&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"A Loja Virtual pode utilizar SQL para gerenciar dados de clientes e transações, ilustrando uma aplicação prática da linguagem."</data>
+      <data key="d5">"aplicação prática, gerenciamento de dados"</data>
+      <data key="d6">chunk-52f3c0750175c20f48f77a45f517c947</data>
+    </edge>
+    <edge source="&quot;BANCO DE DADOS RELACIONAL&quot;" target="&quot;TABELA DE CLIENTES&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"A Tabela de Clientes é uma parte do Banco de Dados Relacional, armazenando informações de clientes."</data>
+      <data key="d5">"entidade, tabela"</data>
+      <data key="d6">chunk-52f3c0750175c20f48f77a45f517c947</data>
+    </edge>
+    <edge source="&quot;MODELAGEM DE DADOS&quot;" target="&quot;MODELO RELACIONAL&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"A Modelagem de Dados utiliza o Modelo Relacional como uma das formas de organizar e estruturar os dados."</data>
+      <data key="d5">"modelagem de dados, organização de dados"</data>
+      <data key="d6">chunk-039cd6de869c80b53a14602b18e79ee8</data>
+    </edge>
+    <edge source="&quot;MODELO RELACIONAL&quot;" target="&quot;ENTIDADES&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"O Modelo Relacional é composto por entidades, que são objetos ou conceitos que têm existência própria e são representados no modelo de dados."</data>
+      <data key="d5">"modelagem de dados, entidades"</data>
+      <data key="d6">chunk-039cd6de869c80b53a14602b18e79ee8</data>
+    </edge>
+    <edge source="&quot;ENTIDADES&quot;" target="&quot;ATRIBUTOS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"As entidades possuem atributos, que são características ou propriedades que as descrevem e distinguem."</data>
+      <data key="d5">"entidades, atributos"</data>
+      <data key="d6">chunk-039cd6de869c80b53a14602b18e79ee8</data>
+    </edge>
+    <edge source="&quot;ATRIBUTOS&quot;" target="&quot;RELACIONAMENTOS&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"Os atributos podem ser utilizados para estabelecer relacionamentos entre as entidades."</data>
+      <data key="d5">"atributos, relacionamentos"</data>
+      <data key="d6">chunk-039cd6de869c80b53a14602b18e79ee8</data>
+    </edge>
+    <edge source="&quot;LINGUAGEM C LIVRO&quot;" target="&quot;LUIS DAMAS&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Luis Damas é o autor do livro 'Linguagem C Livro', que oferece uma introdução abrangente à linguagem de programação C."</data>
+      <data key="d5">"autor, livro"</data>
+      <data key="d6">chunk-c09cd5b8d52153931d2cbea9ef97bc22</data>
+    </edge>
+    <edge source="&quot;LINGUAGEM C LIVRO&quot;" target="&quot;BERTRAND&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"A editora ou loja online Bertrand vende o livro 'Linguagem C Livro' de Luis Damas."</data>
+      <data key="d5">"editora, livro"</data>
+      <data key="d6">chunk-c09cd5b8d52153931d2cbea9ef97bc22</data>
+    </edge>
+    <edge source="&quot;BERTRAND&quot;" target="&quot;PORTUGAL&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"A editora ou loja online Bertrand está localizada em Portugal, como indicado pelo domínio '.pt' no endereço da página web."</data>
+      <data key="d5">"localização, país"</data>
+      <data key="d6">chunk-c09cd5b8d52153931d2cbea9ef97bc22</data>
+    </edge>
+    <edge source="&quot;BERTRAND&quot;" target="&quot;APRENDA A PROGRAMAR COM C#&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"O livro 'Aprenda a Programar com C#' é editado pela Bertrand."</data>
+      <data key="d5">"editora, livro"</data>
+      <data key="d6">chunk-33dfa99d830e31e4f7d8fdcdf62effe1</data>
+    </edge>
+    <edge source="&quot;BERTRAND&quot;" target="&quot;ANTONIO TRIGO&quot;">
+      <data key="d3">6.0</data>
+      <data key="d4">"Antonio Trigo é autor de um livro editado pela Bertrand."</data>
+      <data key="d5">"autor, editora"</data>
+      <data key="d6">chunk-33dfa99d830e31e4f7d8fdcdf62effe1</data>
+    </edge>
+    <edge source="&quot;APRENDA A PROGRAMAR COM C#&quot;" target="&quot;ANTONIO TRIGO&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"O livro 'Aprenda a Programar com C#' foi escrito por Antonio Trigo."</data>
+      <data key="d5">"autor, livro"</data>
+      <data key="d6">chunk-33dfa99d830e31e4f7d8fdcdf62effe1</data>
+    </edge>
+    <edge source="&quot;APRENDA A PROGRAMAR COM C#&quot;" target="&quot;C#&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"O livro 'Aprenda a Programar com C#' ensina a programar em C#."</data>
+      <data key="d5">"linguagem de programação, livro"</data>
+      <data key="d6">chunk-33dfa99d830e31e4f7d8fdcdf62effe1</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visão Geral</title>
+    <link rel="stylesheet" href="/static/style_index.css">
+    <link rel="icon" href="/static/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <ul class="navbar">
+        <li><a class="active"  href="/copy">Visão Geral</a></li>
+        <li  class="dropdown">
+            <a href="/bot">Assistente Virtual</a>
+            <div class="dropdown-content">
+                <a href="/history">Histórico</a>
+            </div>
+        </li>
+        <li class="dropdown">
+            <a>Conteúdos Educativos</a>
+            <div class="dropdown-content">
+                <a href="/videos">Vídeos</a>
+                <a href="/documents">Documentos</a>
+                <a href="/livros">Livros</a>
+                <a href="/exercicios"> Fichas de Exercícios</a>
+                <a href="/resolverExercicios">Resolver Exercícios</a>
+            </div>
+        </li>
+        <li><a href="/conteudo">Recomendações</a></li>
+        <li class="right">
+        {% if user %}
+            <a href="/logout">Logout</a>
+        {% else %}
+            <a href="/login">Login</a>
+        {% endif %}
+        </li>
+    </ul>
+
+    <div class="plataform-about">
+        <img src="/images/logo_branco.png" class="info-logo">
+<p class="about-text">O Lama Sabe é uma plataforma educativa concebida para apoiar estudantes, proporcionando conteúdos especializados nas diversas áreas de estudo. A plataforma oferece materiais educativos diversificados e recomendações personalizadas, adaptadas às necessidades de cada estudante. Além disso, disponibiliza o bot Tuga, um assistente virtual inteligente que responde a dúvidas, fornece diferentes tipos de recomendações, sugere conteúdos relevantes e auxilia os alunos, tornando o estudo mais acessível e eficiente.</p>
+      </div>
+
+      <div class="container">
+        <div id="top-liked">
+            <h3>Conteúdos preferidos dos utilizadores</h3>
+            <div class="top-liked-content">
+                <ul>
+                    {% for resource in top_liked %}
+                    <li>
+                        <a target="_blank">{{ resource.title }}</a>
+                    </li>
+                    {% endfor %}
+                </ul>
+                <img src="/images/lama.png" alt="Lama" class="top-liked-logo">
+            </div>
+        </div>
+    </div>
+    <div class="tuga-section">
+        <img src="/images/tuga.png" alt="Tuga" class="tuga-logo">
+        <p class="tuga-text">
+            O Tuga é o assistente virtual da plataforma O Lama Sabe, desenvolvido para apoiar os alunos nos estudos e esclarecer dúvidas. Podes perguntar-lhe sobre qualquer tema relacionado e ele fornecerá respostas úteis e informativas. Além disso, o Tuga oferece recomendações personalizadas com base nas tuas preferências. Seja para encontrar materiais de estudo, esclarecer conceitos ou sugerir novos conteúdos, o Tuga está sempre disponível para ajudar.
+        </p>
+    </div>
+
+    
+
+
+
+</body>
+</html>

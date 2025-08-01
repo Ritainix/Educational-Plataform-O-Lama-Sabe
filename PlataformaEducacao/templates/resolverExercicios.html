@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resolver Exercícios</title>
+    <link rel="stylesheet" href="/static/style_resolverExercicios.css">
+</head>
+<body>
+    <ul class="navbar">
+        <li><a href="/copy">Visão Geral</a></li>
+        <li class="dropdown">
+            <a href="/bot">Assistente Virtual</a>
+            <div class="dropdown-content">
+                <a href="/history">Histórico</a>
+            </div>
+        </li>
+        <li class="dropdown">
+            <a>Conteúdos Educativos</a>
+            <div class="dropdown-content">
+                <a href="/videos">Vídeos</a>
+                <a href="/documents">Documentos</a>
+                <a href="/livros">Livros</a>
+                <a href="/exercicios"> Fichas de Exercícios</a>
+                <a href="/resolverExercicios">Resolver Exercícios</a>
+            </div>
+        </li>
+        <li><a href="/conteudo">Recomendações</a></li>
+        <li class="right">
+            {% if user %}
+                <a href="/logout">Logout</a>
+            {% else %}
+                <a href="/login">Login</a>
+            {% endif %}
+        </li>
+    </ul>
+
+    <div class="container">
+        <h2>Resolver Exercícios</h2>
+        <p> * Clica no título para aceder á ficha de exercícios completa</p>
+        
+        <div class="filter-container">
+            <form method="GET" action="/resolverExercicios" id="filter-form">
+                <div class="checkbox-group">
+                    {% for category in categories %}
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="categories" value="{{ category }}" {% if category in request.query_params.getlist('categories') %}checked{% endif %}>
+                            {{ category }}
+                        </label>
+                    {% endfor %}
+                    <button type="submit" class="filter-button">
+                        <img 
+                            id="filter"
+                            src="/images/filtro.png"
+                            class="filter-icon"
+                        >
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <div class="list-container">
+            {% for exercise in exercises %}
+                <div class="list-item">
+                    <p>
+                        <strong>
+                            <h3><a href="{{ exercise.link }}" target="_blank" ">
+                                Exercício {{ loop.index }} * </a></h3>
+                        </strong>
+                    </p>
+                    <p>{{ exercise.question }}</p>
+                    <textarea id="answer-{{ exercise.id }}" placeholder="Escreve a tua resposta"></textarea>
+                    <div class="button-container">
+                        <button onclick="validateAnswer('{{ exercise.id|safe }}')">Validar Resposta</button>
+                    </div>
+                    <div id="result-{{ exercise.id }}" class="result"></div>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <script>
+        async function validateAnswer(exerciseId) {
+            const answer = document.getElementById(`answer-${exerciseId}`).value;
+            const resultElement = document.getElementById(`result-${exerciseId}`);
+            const validateButton = document.querySelector(`button[onclick="validateAnswer('${exerciseId}')"]`);
+
+            if (!answer.trim()) {
+                console.warn("Resposta vazia.");
+            }
+
+            validateButton.disabled = true;
+            validateButton.classList.add('disabled');
+
+            try {
+                const response = await fetch('/chat', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ message: `Validar exercício: ${exerciseId}: ${answer}` })
+                });
+
+                if (!response.ok) {
+                    console.error("Erro na resposta do servidor:", response.status);
+                    resultElement.textContent = 'Erro ao validar a resposta.';
+                    resultElement.style.color = 'red';
+                    return;
+                }
+
+                const result = await response.json();
+                const botMessage = marked.parse(result.response);
+                resultElement.innerHTML = botMessage;
+                resultElement.style.color = 'green';
+            } catch (error) {
+                console.error('Erro ao validar a resposta:', error);
+                resultElement.textContent = 'Erro ao validar a resposta.';
+                resultElement.style.color = 'red';
+            } finally {
+                validateButton.disabled = false;
+                validateButton.classList.remove('disabled');
+            }
+        }
+    </script>
+</body>
+</html>

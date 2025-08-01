@@ -1,0 +1,206 @@
+body {
+    font-family: "Karma", sans-serif;
+    background: #f8fff8;
+    margin: 0;
+    padding: 0;
+}
+
+
+.content {
+    margin-top: 40px;
+}
+
+ul.navbar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #16746e;
+}
+
+ul.navbar li {
+    float: left;
+}
+
+ul.navbar li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+ul.navbar li a:hover {
+    background-color: #104e4a;
+}
+
+ul.navbar li.dropdown {
+    display: inline-block;
+}
+
+ul.navbar li.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #15615c;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: white;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+.dropdown-content a:hover {
+    background-color: #111;
+}
+
+
+.navbar .right {
+    margin-left: auto;
+}
+
+.card-footer {
+    padding: 10px;
+    border-top: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+}
+
+#user-input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 10px;
+    font-size: 1rem;
+}
+
+ul.navbar li.right {
+    float: right;
+}
+
+#recommendations-box {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #7fafbb;
+    box-shadow: 2px 2px 2px 2px #b4d3c4;
+    border-radius: 10px;
+}
+
+.recommendation-item {
+    margin-bottom: 15px;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.recommendation-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.recommendation-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #167445;
+    text-decoration: none;
+    flex-grow: 1;
+}
+
+.recommendation-title:hover {
+    text-decoration: underline;
+}
+
+.like-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #167445;
+}
+
+.like-button:hover {
+    background-color: #104e4a;
+}
+
+.heart-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.seta-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #167445;
+}
+
+.seta-button:hover {
+    background-color: #104e4a;
+}
+
+.seta-icon {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.resource-type {
+    color: #5a99ee;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.recommendation-title {
+    text-decoration: none;
+}
+
+.recommendation-title:hover {
+    text-decoration: none; 
+}
+
+h3 {
+    font-size: 1.2rem;
+    margin: 10px 0;
+    text-align: left;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+p {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}

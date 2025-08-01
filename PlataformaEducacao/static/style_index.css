@@ -1,0 +1,221 @@
+body {
+    font-family: "Karma", sans-serif;
+    background: #f8fff8;
+    margin: 0;
+    padding: 0;
+}
+
+
+.content {
+    margin-top: 40px;
+}
+
+/* NAVBAR */
+ul.navbar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #16746e;
+}
+
+ul.navbar li {
+    float: left;
+}
+
+ul.navbar li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+ul.navbar li a:hover {
+    background-color: #104e4a;
+}
+
+ul.navbar li.dropdown {
+    display: inline-block;
+}
+
+ul.navbar li.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+ul.navbar {
+    overflow: visible;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #15615c;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: white;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+.dropdown-content a:hover {
+    background-color: #111;
+}
+
+.card-footer {
+    padding: 10px;
+    border-top: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: #fff;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+ul.navbar li.right {
+    float: right;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+}
+ul.navbar li img {
+    width: 30px;
+    height: auto;
+    margin: 5px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.info-logo {
+    width: 200px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+
+.plataform-about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: justify;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 30px;
+}
+
+.about-text {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #333;
+    text-align: justify;
+    flex: 1;
+}
+
+#top-liked {
+    max-width: 1000px;
+    margin: 20px auto;
+    text-align: justify;
+}
+
+#top-liked h3 {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.top-liked-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.top-liked-content ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    flex: 1;
+}
+
+.top-liked-content ul li {
+    margin: 10px 0;
+}
+
+.top-liked-content ul li a {
+    text-decoration: none;
+    color: #16746e;
+    font-weight: bold;
+}
+
+
+
+
+
+.top-liked-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.top-liked-header h3 {
+    margin: 0;
+    font: size 1.5em;
+    text-align: center;
+}
+
+.top-liked-logo {
+    width: 130px;
+    height: auto;
+    margin-left: 10px;
+}
+
+.tuga-section {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+   
+}
+
+.tuga-logo {
+    width: 150px;
+    height: auto;
+    margin-right: 20px;
+}
+
+.tuga-text {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #333;
+    text-align: justify;
+    flex: 1;
+}

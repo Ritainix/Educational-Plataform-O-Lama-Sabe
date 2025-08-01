@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vídeos</title>
+    <link rel="stylesheet" href="/static/style_video.css">
+    <link rel="icon" href="/static/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <ul class="navbar">
+        <li><a href="/copy">Visão Geral</a></li>
+        <li><a href="/bot">Assistente Virtual</a></li>
+        <li class="dropdown">
+            <a>Conteúdos Educativos</a>
+            <div class="dropdown-content">
+                <a href="/videos">Vídeos</a>
+                <a href="/documents">Documentos</a>
+                <a href="/livros">Livros</a>
+                <a href="/exercicios">Fichas de Exercícios</a>
+                <a href="/resolverExercicios">Resolver Exercícios</a>
+            </div>
+        </li>
+        <li><a href="/conteudo">Recomendações</a></li>
+        <li class="right">
+            {% if user %}
+                <a href="/logout">Logout</a>
+            {% else %}
+                <a href="/login">Login</a>
+            {% endif %}
+        </li>
+    </ul>
+
+    <div class="container">
+        {% if login_required %}
+            <p>Por favor faça login para ver os vídeos.</p>
+        {% else %}
+        <h2>Lista de Vídeos</h2>
+        <div id="videos-list">
+
+            <div class="filter-container">
+                <form method="GET" action="/videos" id="filter-form">
+                    <div class="checkbox-group">
+                        {% for category in categories %}
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="categories" value="{{ category }}" {% if category in request.query_params.getlist('categories') %}checked{% endif %}>
+                                {{ category }}
+                            </label>
+                        {% endfor %}
+                        <button type="submit" class="filter-button">
+                            <img 
+                                id="filter"
+                                src="/images/filtro.png"
+                                class="filter-icon"
+                            >
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            {% for video in videos %}
+                <div class="video-item">
+                    <h5>{{ video.title }}</h5>
+                    {% if 'watch?v=' in video.link %}
+                        <iframe width="560" height="315" src="{{ video.link | replace('watch?v=', 'embed/') }}" frameborder="0" allowfullscreen></iframe>
+                    {% else %}
+                        <p>O link do vídeo não é válido.</p>
+                    {% endif %}
+                    
+                    <div class="button-group1">
+                        <button class="like-button" onclick="likeResource('{{ video.id }}')">
+                            <img 
+                                id="like-icon-{{ video.id }}" 
+                                src="/images/{{ 'heart.png' if video.liked else 'heart_empty.png' }}" 
+                                alt="Gosto" 
+                                class="heart-icon"
+                            >
+                        </button>
+                    </div>
+                </div>
+            {% endfor %}
+            {% if current_category is not none %}
+                </div>
+                </div>
+            {% endif %}
+        </div>
+        {% endif %}
+    </div>
+
+    <script>
+        async function likeResource(resourceId) {
+            try {
+                const response = await fetch('/like', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ resource_id: resourceId })
+                });
+
+                const result = await response.json();
+                if (response.ok) {
+                    const likeIcon = document.getElementById(`like-icon-${resourceId}`);
+                    if (likeIcon.src.includes("heart_empty.png")) {
+                        likeIcon.src = "/images/heart.png";
+                        likeIcon.alt = "Gostado";
+                    } else {
+                        likeIcon.src = "/images/heart_empty.png";
+                        likeIcon.alt = "Não gostado";
+                    }
+
+                    console.log(result.message);
+                } else {
+                    alert(result.message);
+                }
+            } catch (error) {
+                console.error('Erro ao processar o gosto:', error);
+                alert('Ocorreu um erro ao processar o gosto.');
+            }
+        }
+    </script>
+</body>
+</html>

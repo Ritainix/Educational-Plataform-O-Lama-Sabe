@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="/static/style_login.css">
+    <link rel="icon" href="/static/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <ul class="navbar">
+        <li><a href="/">Visão Geral</a></li>
+        <li  class="dropdown">
+            <a href="/bot">Assistente Virtual</a>
+            <div class="dropdown-content">
+                <a href="/history">Histórico</a>
+            </div>
+        </li>
+        <li class="dropdown">
+            <a>Conteúdos Educativos</a>
+            <div class="dropdown-content">
+                <a href="/videos">Vídeos</a>
+                <a href="/documents">Documentos</a>
+                <a href="/livros">Livros</a>
+                <a href="/resolverExercicios">Resolver Exercícios</a>
+            </div>
+        </li>
+        <li><a href="/conteudo">Recomendações</a></li>
+        <li class="right">
+            {% if user %}
+                <a href="/logout">Logout</a>
+            {% else %}
+                <a href="/login">Login</a>
+            {% endif %}
+        </li>
+    </ul>
+
+    <!-- Contêiner para mensagens de erro -->
+    <div id="message-container" style="color: red; text-align: center; margin-bottom: 20px;">
+        {% if request.query_params.get('message') %}
+            <p>{{ request.query_params.get('message') }}</p>
+        {% endif %}
+    </div>
+
+    <form id="login-form" action="/login" method="post">
+        <div class="imgcontainer">
+            <img src="/images/logo_branco.jpg" alt="Avatar" class="avatar">
+        </div>
+
+        <div class="container">
+            <label for="username"><b>Utilizador</b></label>
+            <input type="text" placeholder="Nome do Utilizador" name="username" required>
+
+            <label for="password"><b>Palavra-passe</b></label>
+            <input type="password" placeholder="Insere a palavra-passe" name="password" required>
+                
+            <button type="submit">Login</button>
+            <!-- <label>
+                <input type="checkbox" checked="checked" name="remember"> Remember me
+            </label> -->
+            
+        </div>
+
+        <div class="container" style="background-color:#f1f1f1">
+            <span class="psw-left"><a href="/register">Regista-te</a></span>
+        </div>
+    </form>
+</body>
+</html>

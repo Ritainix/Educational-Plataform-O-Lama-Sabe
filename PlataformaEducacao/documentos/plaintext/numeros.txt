@@ -1,0 +1,860 @@
+Bases de Numeração
+e
+Representação de Números em Computador
+Ana Paula Tomás
+Nelma Moreira
+Departamento de Ciência de Computadores
+Faculdade de Ciências, Universidade do Porto
+email: {apt,nam}@ncc.up.pt
+
+Departamento de Ciência de Computadores da FCUP
+
+1 Bases de numeração
+
+2
+
+1
+
+Bases de numeração
+
+1.1
+
+Sistema de representação posicional
+
+Num sistema de numeração de base (ou raiz) b usa-se b sı́mbolos diferentes para b dı́gitos
+(de 0 a b − 1). Os números são representados por uma sequência de dı́gitos.
+Exemplo: Base 10
+1358 = 1 × 103 + 3 × 102 + 5 × 101 + 8 × 100
+Os dı́gitos na base 10 são 0, 1, 2, 3, 4, 5, 6, 7, 8 e 9. Os dı́gitos na base 2 são 0 e 1, e
+normalmente são designados por bits. Por exemplo,
+101110(2) = 1 × 25 + 0 × 24 + 1 × 23 + 1 × 22 + 1 × 21 + 0 × 20
+O seguinte teorema justifica esta representação:
+Teorema 1 Algoritmo de divisão de inteiros (divisão euclidiana de inteiros):
+∀a ∈ ZZ ∀b ∈ ZZ+ ∃1 q ∈ ZZ∃1 r ∈ ZZ : a = bq + r ∧ 0 ≤ r < b
+Obs: q é o quociente e r o resto da divisão inteira de a por b
+Corolário 1
+∀a ∈ ZZ+ ∀b ∈ ZZ+ \ {1}∃1 r0 , r1 , . . . , rm ∈ ZZ : 0 ≤ r0 , r1 , . . . , rm < b ∧
+rm ̸= 0 ∧ a = rm bm + rm−1 bm−1 + . . . + r2 b2 + r1 b + r0
+Dem. Sejam a e b inteiros com a > 0 e b > 1. Tem-se ou a < b ou a ≥ b. Se a < b então
+a = 0b + a. Portanto, 0 < r0 = a. Se a ≥ b então, pelo algoritmo de divisão inteira,
+existem q0 e r0 únicos tais que a = bq0 + r0 , com 0 ≤ r0 < b. Se q0 < b, toma-se
+r1 = q0 e obtém-se a = r1 b + r0 . Se q0 ≥ b, então o processo repete-se agora para q0 .
+Ou seja, q0 = bq1 + r1 , com 0 ≤ r1 < b. Logo,
+a = bq0 + r0 = b(bq1 + r1 ) + r0 = b2 q1 + br1 + r0
+Se q1 < b, toma-se r2 = q0 e obtém-se a = b2 r2 + br1 + r0 . Se q1 ≥ b, então o processo
+repete-se agora para q1 . O processo termina porque a > q0 > q1 > . . . e qualquer qi
+é não negativo. 2
+r0 , r1 , r2 , . . . rm dizem-se dı́gitos de representação de a na base b, e escreve-se
+a = rm . . . r2 r1 r0(b)
+r0 diz-se o dı́gito menos significativo e rm o dı́gito mais significativo.
+Exemplos:
+
+Departamento de Ciência de Computadores da FCUP
+
+1.1
+
+Sistema de representação posicional
+
+3
+
+(i)
+125(10) = 53 = 1000(5) = 26 + 25 + 24 + 23 + 22 + 20 = 1111101(2) = 175(8) = 7D(16)
+
+125 5
+0 25
+r0 0
+r1
+
+5
+5
+0
+r2
+
+5
+1
+r3
+
+125 2
+1 62 2
+r0 0 31 2
+r1 1 15
+r2 1
+r3
+
+2
+7
+1
+r4
+
+125 8
+5 15
+r0 7
+r1
+2
+3
+1
+r5
+
+8
+1
+
+125 16
+13 7
+r0
+r1
+
+r2
+2
+1
+r6
+
+(ii)
+101110(2) = 46(10)
+
+101110(2) = 1 × 25 + 0 × 24 + 1 × 23 + 1 × 22 + 1 × 21 + 0 × 20 = 32 + 8 + 4 + 2 = 46(10)
+46 2
+0 23 2
+r0 1 11
+r1 1
+r2
+
+2
+5
+1
+r3
+
+2
+2
+0
+r4
+
+2
+1
+r5
+
+46(10) = 23 × 2 + 0 = (11 × 2 + 1) × 2 + 0 = ((5 × 2 + 1) × 2 + 1) × 2 + 0 =
+(((2 × 2 + 1) × 2 + 1) × 2 + 1) × 2 + 0 =
+((((2 × 1 + 0) × 2 + 1) × 2 + 1) × 2 + 1) × 2 + 0 =
+1 × 25 + 0 × 24 + 1 × 23 + 1 × 22 + 1 × 21 + 0 × 20 = 101110(2)
+Para além da base 2 são habitualmente usadas em computação as seguintes bases de numeração:
+Octal (base 8) e Hexadecimal (base 16): Os dı́gitos em octal são 0, 1, 2, 3, 4,
+5, 6 e 7. Embora os restos da divisão por 16 sejam 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11,. . . ,
+
+Departamento de Ciência de Computadores da FCUP
+
+1.1
+
+Sistema de representação posicional
+
+4
+
+15, por convenção, os dı́gitos em hexadecimal a partir de 10 são representados pelas letras
+maiúsculas de A a F. Os números representados na base octal são habitualmente indexados
+por (o), por exemplo 235(o) , e os na base hexadecimal por (h), por exemplo F 15A(h) .
+Em resumo:
+Designação
+Base
+Binário
+2
+Octal
+8(=23 )
+Hexadecimal 16(=24 )
+Decimal
+10
+
+Dı́gitos
+0a1
+0a7
+0 a 9, A, B, C, D, E, F
+0a9
+
+Exercı́cio 1 Das sequências seguintes indique as que podem ser representações de inteiros
+na base 4, e determine as representações base 9 correspondentes: 78412, 12323, 0012323,
+1232300.
+Exercı́cio 2 Converter a binário: 153(10) , 153(6) , 153(8) , 153(16) .
+Exercı́cio 3 Converter a hexadecimal: 153(10) , 151323(10) , 153(8) , 1010101111(2) .
+Exercı́cio 4 Converter a octal: 1123(4) , 151323(10) , 153(8) , 1010101111(2) .
+Exercı́cio 5 Converter para as bases 251 e 666 os seguintes números em decimal:
+1383, 1498, 1500, 1580, 1640
+Exercı́cio 6 Represente:
+(i) x na base x (x ∈ N )
+(ii) xn e xn − 1 em base x (x, n ∈ N )
+1.1.1
+
+Conversões de Binário a Octal e Hexadecimal e vice-versa
+
+Seja por exemplo, 101011110(2) um binário que se pretende converter a octal. Como foi
+visto,
+1 × 28 + 0 × 27 + 1 × 26 + 0 × 25 + 1 × 24 + 1 × 23 + 1 × 22 + 1 × 2 + 0
+é o inteiro que ele representa. A representação octal correspondente pode ser obtida agrupando os dı́gitos binário 3 a 3: uma vez que 8 = 23 e 82 = 26 , tem-se
+26 ×(1×22 +0×2+1×2)+23 ×(0×22 +1×2+1)+(1×22 +1×2+0) = 82 ×5+8×3+6 = 536(2)
+Em geral se ak . . . a4 a3 a2 a1 a0(2) , sendo k ≥ 0, representa o inteiro
+
+Departamento de Ciência de Computadores da FCUP
+
+1.1
+
+Sistema de representação posicional
+
+5
+
+ak 2k + . . . + a5 25 + a4 24 + a3 23 + a2 22 + a1 21 + a0 20
+então a representação em octal do mesmo inteiro pode ser obtida da forma descrita:
+ak 2k + . . . + 23 (a5 22 + a4 21 + a3 20 ) + (a2 22 + a1 21 + a0 20 ) =
+ak 2k + . . . + 8(a5 22 + a4 21 + a3 20 ) + (a2 22 + a1 21 + a0 20 )
+Notar que na expressão resultante, qualquer potência de 8 tem por coeficiente
+ai+2 22 + ai+1 2 + ai
+para algum i, o qual é sempre não negativo e inferior a 8, podendo assim ser dı́gito da
+representação octal. A cada dı́gito octal correspondem 3 dı́gitos em binário. Do mesmo
+modo, a cada dı́gito hexadecimal correspondem 4 dı́gitos em binário. Assim, para converter
+um binário a hexadecimal, agrupa-se os seus dı́gitos em grupos de 4 correspondendo a cada
+um desses grupos um dı́gito hexadecimal. Por exemplo,
+101011110(2) ⇒ 1 | 0101 | 1110 ⇒ 1 | 5 | E ⇒ 15E(h)
+Para converter um binário a octal procede-se de modo idêntico mas formando grupos
+de 3. Por exemplo,
+101011110(2) ⇒ 101 | 011 | 110 ⇒ 5 | 3 | 6 ⇒ 536(o)
+Inversamente, se se pretender converter de hexadecimal a binário basta associar a cada
+um dos dı́gitos hexadecimal o grupo de 4 dı́gitos binários correspondente. Por exemplo,
+3AC3A(h) ⇒ 0011 | 1010 | 1100 | 0011 | 1010 ⇒
+11 | 1010 | 1100 | 0011 | 1010 ⇒ 111010110000111010(2)
+Notar a eliminação dos zeros não significativos. O que se acaba de ilustrar é um caso
+particular da seguinte proposição:
+Proposição 1 Se z é um inteiro positivo, a cada dı́gito (com possı́vel excepção do mais
+significativo) da representação de z na base bn corresponde um grupo de n dı́gitos na representação de z na base b, qualquer que seja n inteiro positivo. Mais concretamente,
+se
+ak ak−1 . . . atn atn−1 . . . a2n a2n−1 . . . an an−1 . . . a1 a0
+com k ≥ 0 é a representação na base b de um inteiro positivo z então, a representação do
+mesmo inteiro na base bn é
+wt wt−1 . . . w1 w0
+sendo t + 1 o número de blocos de n dı́gitos da representação de z na base b (podendo
+o último ser completado por zeros não significativos), e wi (i ≤ t) o dı́gito da base bn
+que representa o inteiro a2in−1 . . . ain+1 ain(b) (representação base b a menos de zeros não
+significativos).
+
+Departamento de Ciência de Computadores da FCUP
+
+1.1
+
+Sistema de representação posicional
+
+6
+
+Exercı́cio 7 Repita os exercı́cios 2 a 4.
+Exercı́cio 8 Mostre a proposição anterior. Sugestão:
+(i) comece por mostrar que wt wt−1 . . . w1 w0 conforme descrito pode ser representação
+base bn de z; use em seguida o facto da representação numa base ser única para
+concluir que wt wt−1 . . . w1 w0 é a representação de z.
+(ii) mostre depois que se wt wt−1 . . . w1 w0 representa z na base bn , a representação de z
+na base b é
+ak ak−1 . . . atn atn−1 . . . a2n a2n−1 . . . an an−1 . . . a1 a0
+1.1.2
+
+Adição e Multiplicação na base b
+
+Recorde como se adicionam dois inteiros representados na base 10, calculando por exemplo
+987654 + 73561.
+Exercı́cio 9 Justifique que se x e y são inteiros positivos representados na base 10 por
+xk xk−1 . . . x1 x0 e ym ym−1 . . . y1 y0 respectivamente então sp sp−1 . . . s1 s0 , a representação na
+base 10 de x + y, pode ser obtida da forma seguinte: No caso de x0 + y0 < 10, tomase s0 = x0 + y0 e repete-se o processo para os dı́gitos seguintes. Senão, s0 é tal que
+x0 + y0 = 1s0 , adicionando-se 1 a x1 + y1 repetindo-se o processo (global) para os dı́gitos
+seguintes. Quando k < m (respectivamente m < k) pode-se considerar xi = 0, i ≥ k
+(respectivamente yi = 0, i ≥ m). Notar que p = max(k, m) ou p = max(k, m) + 1 sendo
+neste último caso sp = 1.
+Exercı́cio 10 Justifique que se x e y são inteiros positivos representados na base b por
+xk xk−1 . . . x1 x0 e ym ym−1 . . . y1 y0 respectivamente então sp sp−1 . . . s1 s0 , a representação na
+base b de x + y, pode ser obtida por um processo análogo ao descrito em 9 (isto é, seguindo
+a regra/algoritmo habitual).
+As regras/algoritmos usuais para adição e multiplicação base 10 são válidas quando se
+utilizam representações em qualquer outra base, embora sejam obviamente diferentes as
+tabuada dessas operações. O mesmo se pode dizer para subtracção (aditivo maior do que
+subtractivo) e divisão inteira. Assim, por exemplo:
+Tabuadas de adição e multiplicação binário:
++2 0 1
+0
+0 1
+1
+1 10
+
+×2 0 1
+0
+0 0
+1
+0 1
+
+Tabuadas de adição e multiplicação em octal:
+
+Departamento de Ciência de Computadores da FCUP
+
+1.1
+
+Sistema de representação posicional
+
++8
+0
+1
+2
+3
+4
+5
+6
+7
+
+0 1 2 3
+0 1 2 3
+1 2 3 4
+2 3 4 5
+3 4 5 6
+4 5 6 7
+5 6 7 10
+6 7 10 11
+7 10 11 12
+
+4
+4
+5
+6
+7
+10
+11
+12
+13
+
+5
+5
+6
+7
+10
+11
+12
+13
+14
+
+6
+6
+7
+10
+11
+12
+13
+14
+15
+
+7
+7
+10
+11
+12
+13
+14
+15
+16
+
+7
+
+×8
+0
+1
+2
+3
+4
+5
+6
+7
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+1
+0
+1
+2
+3
+4
+5
+6
+7
+
+2 3 4 5 6 7
+0 0 0 0 0 0
+2 3 4 5 6 7
+4 6 10 12 14 16
+6 11 14 17 22 25
+10 14 20 24 30 34
+12 17 . . . . . . . . . . . . . .
+.......................
+. . . . . . . . . . . . . . . . . . . 61
+
+Exercı́cio 11 Complete a tabuada de multiplicação base 8, e determine as tabelas para a
+base hexadecimal.
+Exercı́cio 12 Calcule:
+(i) 1110010(2) + 111001111(2) em binário.
+(ii) 1F 5(h) + 111001111(2) em hexadecimal.
+(iii) 1330(4) + 123(4) em octal.
+(iv) 1F 5(h) + ABCD(h) + 1F B(h) em hexadecimal.
+(v) ABCD(h) − 1F B(h) em hexadecimal.
+(vi) 73542(o) × 27(10) em octal.
+(vii) 73542(o) /27(10) em octal.
+(viii) 111000010(2) /111(2) em binário.
+Exercı́cio 13 (i) Qual a condição para que um inteiro representado na base 10 seja
+divisı́vel por 100? E se a base for 2, para que seja divisı́vel por 4?
+(ii) Dado um inteiro representado numa certa base b qual é a condição necessária e
+suficiente que deve ser satisfeita por essa representação para que o inteiro seja divisı́vel
+por bk , sendo k inteiro não negativo. Justifique.
+Exercı́cio 14 Justifique o seguinte critério de divisibilidade por 9: Um inteiro é divisı́vel
+por 9 se a soma dos dı́gitos da sua representação na base 10 for divisı́vel por 9.
+Exercı́cio 15 Justifique que um critério suficiente de divisibilidade por 11 é o seguinte:
+Um inteiro é divisı́vel por 11 se a soma dos dı́gitos de ordem par da sua representação na
+base 10 for igual à soma dos dı́gitos de ordem ı́mpar.
+
+Departamento de Ciência de Computadores da FCUP
+
+1.2
+
+Representação de números com um número fixo de dı́gitos
+
+1.2
+
+Representação de números com um número fixo de dı́gitos
+
+8
+
+Num computador cada inteiro é representado por um número fixo de bits. Em 8 bits, 13
+seria representado por 00001101. Isto é, introduzem-se 0 à esquerda sempre que o número
+de bits da representação do inteiro seja menor que o número fixo de bits. Se tal número
+for n, os bits são designados da direita para a esquerda por bit0 , bit1 , . . . , bitn−1 . O bitn−1
+diz-se o bit mais significativo.
+Por outro lado, ao fixar-se o número de bits da representação limita-se os valores que
+podem ser representados.
+Se o número de bits for 8 o maior inteiro positivo que se pode representar é:
+1
+1
+1
+1
+1
+1
+1
+1
+bit 7
+
+bit 6
+
+bit 5
+
+bit 4
+
+bit 3
+
+bit 2
+
+bit 1
+
+bit 0
+
+cujo valor é
+27 × 1 + 26 × 1 + 25 × 1 + 24 × 1 + 23 × 1 + 22 × 1 + 21 × 1 + 20 × 1 = 255(= 28 − 1)
+Em geral, com n bits podemos representar números inteiros positivos de 0 a 2n − 1.
+Teorema 2 O maior inteiro positivo que se pode representar na base b com n dı́gitos é
+bn − 1.
+Dem. Suponhamos que A é representado com n dı́gitos na base b por an−1 an−2 . . . a1 a0
+com ai ∈ {0, . . . , b − 1}. Então,
+A = an−1 bn−1 + an−2 bn−2 . . . a1 b1 + a0 b0 =
+
+n−1
+X
+
+ai b i
+
+i=0
+
+Ora,
+n−1
+X
+i=0
+
+ai b i ≤
+
+n−1
+X
+
+(b − 1)bi
+
+i=0
+
+= (b − 1)
+
+n−1
+X
+
+bi
+
+i=0
+0
+
+b − b × bn−1
+1−b
+1 − bn
+= (b − 1)
+1−b
+= bn − 1
+
+= (b − 1)
+
+2
+Exercı́cio 16
+
+(i) Qual é o número mı́nimo de bits necessário para representar 1125?
+
+(ii) Qual o valor máximo que pode ser representado com esse número de bits?
+Normalmente o número de bits usados são 8, 16, 32 ou 64. Com 8 bits podemos
+representar inteiros entre 0 e 255, com 16 bits entre 0 e 65535, com 32 bits entre 0 a
+4294967295, etc.
+
+Departamento de Ciência de Computadores da FCUP
+
+1.2
+1.2.1
+
+Representação de números com um número fixo de dı́gitos
+
+9
+
+Representação de números negativos
+
+Para representar números inteiros positivos e negativos numa base b e com um número fixo
+n de dı́gitos é necessário codificar o sinal e encontrar um processo eficiente de determinar
+se um número é positivo ou negativo. Normalmente é reservado um dı́gito para indicar
+o sinal. Por exemplo, sendo A = an−1 an−2 . . . a1 a0 (b) , se an−1 = 0 então A é positivo, se
+an−1 = b − 1 o número é negativo.
+Vamos considerar duas maneiras habituais de representar números inteiros positivos e
+negativos e que obedecem à condição de sinal apresentada. Vamos supor que a base é a 2
+e que o número de dı́gitos é n, mas os resultados podem ser generalizados para qualquer
+base b.
+Representação com sinal Reserva-se o bit mais à esquerda para o sinal e os restantes
+para o módulo do número.
+n bits
+}|
+
+z
+n−1
+
+sinal
+
+n−2
+
+.......
+modulo
+
+{
+0
+
+O bit de sinal é 0 para os positivos e é 1 para os negativos. Assim, um número positivo
+é da forma A = 0an−2 . . . a1 a0 e um negativo A = 1an−2 . . . a1 a0 . Com n bits podemos
+representar números positivos de 0 a 2n−1 − 1 e negativos de −(2n−1 − 1) a 0.
+As representações de dois números com o mesmo módulo diferem apenas no bit de sinal.
+Se n = 3 temos o seguinte quadro:
+Valor Representação com sinal
+0
+000
+1
+001
+2
+010
+3
+011
+-0
+100
+-1
+101
+-2
+110
+-3
+111
+Um problema deste método é que o zero tem duas representações: +0 e −0. Mais
+importante, ainda é que para fazer adições de números de sinal diferente é necessário
+primeiro determinar qual é o maior e qual o sinal do resultado. O mesmo problema surge
+para a subtracção, que pode ser tratada como a adição associando o sinal negativo ao
+subtraendo, x − y = x + (−y).
+Complemento para 2 Neste método pretende-se que metade dos números representados sejam não negativos e a outra metade corresponda a números negativos. De 0 a
+2n−1 − 1 tem-se números não negativos e de 2n−1 a 2n − 1 números negativos. Para os
+
+Departamento de Ciência de Computadores da FCUP
+
+1.2
+
+Representação de números com um número fixo de dı́gitos
+
+10
+
+positivos a representação coincide com a representação anterior. Os números negativos são
+complementos para a base. Por definição, o complemento para 2 de x numa representação
+de n bits é o inteiro 2n − x.
+Se n = 3 então -1 é representado por 111 pois 23 − 1 = 7.
+Em resumo, temos o seguinte quadro para n = 3:
+Valor Complemento para 2
+0
+000
+1
+001
+2
+010
+3
+011
+-4
+100
+-3
+101
+-2
+110
+-1
+111
+Usando a definição de complemento para 2, pode-se concluir que 2n−1 representa −2n−1
+e 2n − 1 representa −1.
+No sistema de representação com n bits e complemento para 2 os valores possı́veis dos
+inteiros representáveis variam de −2n−1 a 2n−1 − 1. Note que os números negativos estão
+“ordenados” por ordem decrescente do seu valor absoluto, isto é, 1 00
+. . . 0} representa o
+| {z
+n−1
+
+negativo com maior valor absoluto (−2n−1 ) e 11
+. . . 1} representa o número negativo com
+| {z
+n
+
+menor valor absoluto (−1).
+Na tabela seguinte compara-se o significado de sequências de n-bits para as três representações de inteiros (com n-bits) apresentadas.
+00. . . 0 01. . . 1 10. . . 0
+10. . . 01
+11. . . 1
+n−1
+n−1
+n−1
+Sem sinal
+0
+2
+−1 2
+2
++1
+2n − 1
+n−1
+0
+2
+−1
+0
+-1
+−(2n−1 − 1)
+Com sinal
+Complemento para 2
+0
+2n−1 − 1 −2n−1 −(2n−1 − 1)
+-1
+Para além de só haver um zero, neste caso todos os negativos tem 1 como bit mais
+significativo, que também funciona como bit de sinal. Outra vantagem deste método é que
+as adições podem ser feitas sem analisar o sinal dos operandos e nas subtracções basta
+calcular o complemento para 2 do subtraendo e adicionar o valor resultante ao subtractivo.
+Exercı́cio 17 Quais os inteiros que podem ser representados num sistema de complemento
+para 2 em 8, 16, e 32 bits?
+Como 2n − x = (2n − 1 − x) + 1 e 2n − 1 − x pode ser obtido complementando
+todos os dı́gitos de x (isto é trocando os uns com os zeros e os zeros com os uns, uma vez
+que 2n − 1 = (11
+. . . 1}), pode-se usar a seguinte regra prática para calcular o complemento
+| {z
+n
+
+para 2 de um inteiro positivo x:
+toma-se a representação em binário de x com n bits; troca-se nessa representação cada 1 em 0 e cada 0 em 1 e adiciona-se ao resultado 1
+
+Departamento de Ciência de Computadores da FCUP
+
+1.3
+
+Adição e Subtracção de inteiros
+
+11
+
+Por exemplo, para representar o inteiro −3 em 8 bits e complemento para 2, tomase 00000011 (binário 3); efectua-se a troca indicada obtendo-se 11111100 e soma-se 1
+resultando 11111101.
+Exercı́cio 18
+1. Qual a representação em 8-bits e complemento para 2 dos números −120 e −1 ?
+2. Determine a representação 8-bits e complemento para 2 dos números 01100110,
+10001000 e 11111111.
+Para obter o valor decimal basta considerar que a parcela an−1 2n−1 é negativa. Por
+exemplo,
+110(2) = 1 × (−22 ) + 1 × 21 + 0 × 20 = −4 + 2 + 0 = −2(10)
+Exercı́cio 19 Quais os inteiros representados em 8-bits e complemento para 2 por F 2(h) ,
+4F(h) , A3(h) , 10010000, 00000000, 10000000, 7F(h) ?
+Exercı́cio 20 Represente em complemento para 2 e com 8 bits os números inteiros seguintes 25, -25, 41, 56, 19, -31, e -87.
+Exercı́cio 21 Suponha que a representação em complemento para dois com 4 dı́gitos de
+um inteiro é 1101. Como é a representação com:
+(i) 6 dı́gitos
+(ii) 8 dı́gitos
+(iii) n dı́gitos, com n ≥ 4.
+Exercı́cio 22 Suponha agora que, em 4 dı́gitos, a representação em complemento para dois
+é 0101. Como responderia às alı́neas anteriores? Em geral, dado um inteiro x representado
+em n dı́gitos como procederia para obter a sua representação com mais dı́gitos?
+
+1.3
+
+Adição e Subtracção de inteiros
+
+1.3.1
+
+Inteiros não negativos
+
+Para adicionar dois inteiros não negativos, segue-se o algoritmo habitual de adição binária;
+se se tiver uma representação de m bits e a soma for superior a 2m − 1 (o maior inteiro
+positivo com m bits) diz-se que há transporte e o valor resultante está errado.
+Por exemplo, existe transporte depois de efectuar a soma em 8-bits dos inteiros positivos
+10010000 e 11111101 cujo resultado é 10001101.
+Na subtracção de dois inteiros não negativos, se o valor da diferença for inferior a zero,
+diz-se que há transporte e o valor obtido está errado. Por exemplo: a diferença em 8-bits
+10010000 − 11111101 = 10010011 (resultado errado)
+
+Departamento de Ciência de Computadores da FCUP
+
+1.3
+
+Adição e Subtracção de inteiros
+
+1.3.2
+
+12
+
+Adição e Subtracção de inteiros em complemento para dois
+
+Uma das vantagens da representação em complemento para dois é que o algoritmo para a
+adição para inteiros não negativos pode ser utilizado para quaisquer inteiros, desprezandose o transporte que eventualmente exista nos bits mais significativos. No entanto, dado
+que trabalhamos com um número finito de dı́gitos, pode ocorrer um overflow, indicando
+que o resultado não é representável.
+Se os inteiros são não negativos e a soma for superior a 2m−1 −1 diz-se que há overflow.
+Por exemplo: a soma em 8-bits e complemento para 2 de 01111111 com 00000001 é
+10000000 ou seja, a soma de +127 com +1 é −128(!).
+Se os inteiros são ambos negativos há overflow também designado de underflow), se
+a soma for inferior a −2m−1 .
+Por exemplo: a soma em 8-bits e complemento para 2 de 10000000 com 11111111 seria
+01111111 ou seja, −128 + (−1) = +127 (!).
+Se forem de sinais contrários não pode ocorrer overflow na adição.
+A correcção de “desprezar o transporte”, se não houver overflow, é justificada a seguir.
+Em complemento para 2 com m bits, a representação dum número não negativo coincide
+com a que ele teria numa representação sem sinal e para a representação de um número
+negativo adiciona-se 2m . Quando se adicionam dois números x e y em complemento para
+dois temos 3 situações:
+1. Tanto x comp y são positivos. A soma x+y é um número positivo, cuja representação,
+se existir, é a mesma que para as representações sem sinal.
+2. Um, por exemplo x, é positivo e o outro é negativo. Adicionando, na representação
+em complemento para dois, temos x + y + 2m . Se o valor de x é maior que o valor de
+y, então x + y ≥ 0 e na adição em complemento para dois, isto é, x + y + 2m , haverá
+um transporte que podemos desprezar obtendo x + y, que é o resultado correcto.
+Caso contrário, não há transporte, pois x + y + 2m é menor que 2m . Como x + y ≤ 0,
+x + y + 2m é a representação correcta em complemento para 2.
+3. Tanto x como y são negativos. Então na representação em complemento para dois a
+adição corresponde a (x + 2m ) + (y + 2m ). Se não existir overflow, então x + y ≥
+−2m−1 , e então existe transporte que desprezando leva a x + y + 2m . Como x + y é
+negativo, essa é uma representação correcta em complemento para dois.
+A subtracção binária de inteiros representados em complemento para 2 reduz-se à
+adição, se se negar o subtraendo. Considere a seguinte tabela:
+(-x)-(-y) = (-x)+y
+(-x)-y=(-x)+(-y)
+y-(-x)=y+x
+y-x=y+(-x)
+
+Exemplos
+10010000-11111101=10010000+00000011=10010011
+10010000-00000011=10010000+11111101=10001101
+00000011-10010000=00000011+ 01110000=01110011
+00000011-00010000=00000011+11110000=11110011
+
+Departamento de Ciência de Computadores da FCUP
+
+2 Representação em vı́rgula fixa
+
+13
+
+Exercı́cio 23 Converta os inteiros seguintes em representações em 8-bits e complemento
+para 2 e efectue as adições. Indique em cada caso se ocorreu um overflow.
+(i) 45 + 60
+(ii) (−45) + 60
+(iii) (−45) + (−80)
+(iv) 78 + 60
+(v) (−78) + (−60)
+
+2
+
+Representação em vı́rgula fixa
+
+A representação posicional de inteiros pode ser generalizada para representar números
+racionais considerando-se potências negativas da base. Por exemplo, na base 10:
+344.45 = 3 × 102 + 4 × 101 + 4 × 100 + 4 × 10−1 + 5 × 10−2
+Podemos ainda escrever:
+344.45 = 34445. × 10−2 = (3 × 104 + 4 × 103 + 4 × 102 + 4 × 101 + 5 × 100 ) × 10−2
+Se se fixar a posição da vı́rgula (neste caso o factor é 10−2 ), o número pode ser tratado
+como um inteiro. Assim as operações com números racionais podem ser feitas internamente
+como operações com inteiros, desde que os factores de ajuste sejam guardados para que o
+resultado final seja correctamente calculado.
+Note-se em particular que as representações de inteiros em computadores estudada
+anteriormente são representações em vı́rgula fixa, com a vı́rgula à direita do bit menos
+significativo. No caso geral, os ajustes da posição da vı́rgula e o seu armazenamento é
+deixado a cargo do programador.
+Contudo, actualmente, a representação em computadores dos números racionais é feita,
+geralmente, em vı́rgula flutuante.
+
+3
+
+Representação em vı́rgula flutuante
+
+A representação de um número racional em vı́rgula flutuante, contrariamente à representação em vı́rgula fixa, é feita através de um par de inteiros que representam respectivamente a mantissa m e o expoente e de forma que para uma determinada base b, o seu valor
+é:
+F = m × be
+Por exemplo, 673 × 1014 .
+
+Departamento de Ciência de Computadores da FCUP
+
+3 Representação em vı́rgula flutuante
+
+14
+
+A designação vı́rgula flutuante resulta do facto de que a posição da vı́rgula depender
+do expoente e portanto não ser fixada previamente.
+A notação mais usada para vı́rgula flutuante é a do IEEE1 . A base é a binária. Em
+precisão simples cada número é representado com 32 bits:
+S E (8 bits) M (23 bits)
+O sinal da mantissa é representado pelo bit S, que por questões de eficiência é separado
+da representação do módulo da mantissa o qual é constituı́do pelos 23 bits mais à direita.
+O valor do módulo da mantissa é normalmente dado por 1.M(2) , isto é, 1 mais o valor de
+M considerado como número racional binário, com a vı́rgula à esquerda do bit mais significativo. Os oito bits restantes são interpretados como um inteiro positivo E e representam
+o expoente cujo valor é E − 127.
+O valor representado é
+F = (−1)S (2E−127 )(1.M )(2)
+excepto se E for 00000000 então F = (−1)S (2−127 )(.M(2) ) e se M também é zero então
+F = 0.
+Considere
+1 10000111 10100000000000000000000
+Neste caso S = 1 indica que o número é negativo; 10000111(2) = 135(10) logo o expoente
+é 135 − 127 = 8; e o módulo da mantissa é
+1 + 0.101(2) = 1 + 1 × 2−1 + 1 × 2−3 = 1 + (5/8) = 1 + 0.625 = 1.625
+O valor representado é −28 × 1.625 = −416.
+O maior número representado é 0 11111111 11111111111111111111111, cujo valor é:
+2255−127 × 1.11..1 − (2) = 2128 × (2 − 2−23 ) ≈ 6.81 × 1038
+O menor positivo é 0 00000000 00000000000000000000001, cujo valor é:
+2−127 × 2−23 = 2−150 ≈ 7 × 10−46
+Existem outras representações em vı́rgula flutuante IEEE, como a precisão dupla em
+que são usados 64 bits e a quádrupla em que são usados 128 bits.
+Exercı́cio 24 Indica o valor das seguintes representações em precisão simples IEEE:
+(i) 0 01110101 01010100000000000000000000
+(ii) 1 00101010 11100000000000000000000000
+Exercı́cio 25 Exprima o mais exactamente possı́vel os seguintes números em precisão
+simples IEEE: 2.5, .0005, 2−40 e 256
+1
+
+Institute of Electrical and Electronics Engineers
+
+Departamento de Ciência de Computadores da FCUP
+
+

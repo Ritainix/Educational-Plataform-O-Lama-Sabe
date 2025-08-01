@@ -1,0 +1,207 @@
+body {
+    font-family: "Karma", sans-serif;
+    background: #f8fff8;
+    margin: 0;
+    padding: 0;
+}
+
+/* NAVBAR */
+/* NAVBAR */
+ul.navbar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #16746e;
+}
+
+ul.navbar li {
+    float: left;
+}
+
+ul.navbar li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+ul.navbar li a:hover {
+    background-color: #104e4a;
+}
+
+ul.navbar li.dropdown {
+    display: inline-block;
+}
+
+ul.navbar li.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+ul.navbar li img {
+    width: 30px;
+    height: auto;
+    margin: 5px;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #15615c;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: white;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+.dropdown-content a:hover {
+    background-color: #111;
+}
+
+.card-footer {
+    padding: 10px;
+    border-top: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #167445;
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #104e4a;
+}
+
+ul.navbar li.right {
+    float: right;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+
+.video-item {
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #7fafbb;
+    box-shadow: 2px 2px 2px 2px #b4d3c4;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 80%;
+    margin: 0 auto 40px auto;
+}
+
+.video-item iframe {
+    width: 740px;
+    height: 460px;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.video-item h5 {
+    margin: 10px 0;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.video-item p {
+    margin: 5px 0;
+    padding: 0;
+}
+
+.button-group1 {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.like-button {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #167445;
+    border: none;
+    cursor: pointer;
+}
+
+.like-button:hover {
+    background-color: #104e4a;
+}
+
+.heart-icon {
+    width: 25px;
+    height: 25px;
+}
+
+.filter-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain; 
+}
+.filter-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+    background-color: #167445;
+    cursor: pointer;
+}
+
+.filter-button:hover {
+    background-color: #104e4a;
+}
+
+/* Organização dos filtros */
+.filter-container {
+    background: #c3ece6;
+    border-radius: 8px;
+    padding: 18px 20px 10px 20px;
+    margin-bottom: 30px;
+    
+    box-shadow: 2px 2px 2px 2px #aacec8;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px 24px;
+    align-items: center;
+}
+
+.checkbox-label {
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}

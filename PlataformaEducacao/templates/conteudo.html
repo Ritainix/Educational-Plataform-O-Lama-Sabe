@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="/static/style_conteudo.css">
+    <link rel="icon" href="/static/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <ul class="navbar">
+        <li><a href="/copy">Visão Geral</a></li>
+        <li  class="dropdown">
+            <a href="/bot">Assistente Virtual</a>
+            <div class="dropdown-content">
+                <a href="/history">Histórico</a>
+            </div>
+        </li>
+        <li class="dropdown">
+            <a>Conteúdos Educativos</a>
+            <div class="dropdown-content">
+                <a href="/videos">Vídeos</a>
+                <a href="/documents">Documentos</a>
+                <a href="/livros">Livros</a>
+                <a href="/exercicios"> Fichas de Exercícios</a>
+                <a href="/resolverExercicios">Resolver Exercícios</a>
+            </div>
+        </li>
+        <li><a class="active" href="/conteudo">Recomendações</a></li>
+        <li class="right">
+            {% if user %}
+                <a href="/logout">Logout</a>
+            {% else %}
+                <a href="/login">Login</a>
+            {% endif %}
+        </li>
+    </ul>
+
+    
+    <h3>Recomendações a pensar em ti</h3>
+    <div id="recommendations-box">
+        
+        {% if message %}
+            <p class="info-message">{{ message }}</p>
+        {% endif %}
+        {% if recommendations %}
+            <ul>
+                {% for resource in recommendations %}
+                <li class="recommendation-item">
+                    <div class="recommendation-header">
+                        <span class="resource-type">{{ resource.type }}  </span>
+                        <a class="recommendation-title">{{ resource.title }}</a>
+                        <button class="like-button" onclick="likeResource('{{ resource.id }}')">
+                            <img 
+                                id="like-icon-{{ resource.id }}" 
+                                src="/images/{{ 'heart.png' if resource.liked else 'heart_empty.png' }}" 
+                                alt="Gosto" 
+                                class="heart-icon"
+                            >
+                        </button>
+                        <a href="{{ resource.link }}" class="seta-button" target="_blank">
+                            <img src="/images/seta.png" alt="Download" class="seta-icon">
+                        </a>
+                    </div>
+                </li>
+                {% endfor %}
+            </ul>
+        {% elif not message %}
+            <p>Não há recomendações disponíveis no momento.</p>
+        {% endif %}
+    </div>
+    <script>
+        async function likeResource(resourceId) {
+            try {
+                const response = await fetch('/like', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ resource_id: resourceId })
+                });
+
+                const result = await response.json();
+                if (response.ok) {
+                    const likeIcon = document.getElementById(`like-icon-${resourceId}`);
+                    if (likeIcon.src.includes("heart_empty.png")) {
+                        likeIcon.src = "/images/heart.png";
+                        likeIcon.alt = "Gostado";
+                    } else {
+                        likeIcon.src = "/images/heart_empty.png";
+                        likeIcon.alt = "Não gostado";
+                    }
+
+                    console.log(result.message);
+                } else {
+                    alert(result.message);
+                }
+            } catch (error) {
+                console.error('Erro ao processar o gosto:', error);
+                alert('Ocorreu um erro ao processar o gosto.');
+            }
+        }
+    </script>
+</body>
+</html>

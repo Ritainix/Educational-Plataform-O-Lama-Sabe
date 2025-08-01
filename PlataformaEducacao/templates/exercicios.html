@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios</title>
+    <link rel="stylesheet" href="/static/style_exercicios.css">
+    <link rel="icon" href="/static/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <ul class="navbar">
+        <li><a href="/copy">Visão Geral</a></li>
+        <li  class="dropdown">
+            <a href="/bot">Assistente Virtual</a>
+            <div class="dropdown-content">
+                <a href="/history">Histórico</a>
+            </div>
+        </li>
+        <li class="dropdown">
+            <a>Conteúdos Educativos</a>
+            <div class="dropdown-content">
+                <a href="/videos">Vídeos</a>
+                <a href="/documents">Documentos</a>
+                <a href="/livros">Livros</a>
+                <a class="active" href="/exercicios">Fichas de Exercícios</a>
+                <a href="/resolverExercicios">Resolver Exercícios</a>
+            </div>
+        </li>
+        <li><a href="/conteudo">Recomendações</a></li>
+        <li class="right">
+            {% if user %}
+                <a href="/logout">Logout</a>
+            {% else %}
+                <a href="/login">Login</a>
+            {% endif %}
+        </li>
+    </ul>
+
+    <div class="container">
+        {% if not exercicios %}
+            <p>Não há fichas de exercícios disponíveis no momento.</p>
+        {% else %}
+            <h2>Fichas de Exercícios</h2>
+            <h3><a href="/resolverExercicios">Exercícios para Resolver</a></h3>
+            <div class="filter-container">
+                <form method="GET" action="/exercicios" id="filter-form">
+                    <div class="checkbox-group">
+                        {% for category in categories %}
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="categories" value="{{ category }}" {% if category in request.query_params.getlist('categories') %}checked{% endif %}>
+                                {{ category }}
+                            </label>
+                        {% endfor %}
+                        <button type="submit" class="filter-button">
+                            <img 
+                                id="filter"
+                                src="/images/filtro.png"
+                                class="filter-icon"
+                            >
+                        </button>
+                    </div>
+                </form>
+            </div>
+            <div class="list-container">
+                {% for exercicio in exercicios %}
+                    <div class="list-item">
+                        <div class="exercicio-header">
+                            <h3 class="exercicio-title">{{ exercicio.title }}</h3>
+                            <div class="button-group">
+                                <button class="like-button" onclick="likeResource('{{ exercicio.id }}')">
+                                    <img 
+                                        id="like-icon-{{ exercicio.id }}" 
+                                        src="/images/{{ 'heart.png' if exercicio.liked else 'heart_empty.png' }}" 
+                                        alt="Gosto" 
+                                        class="heart-icon"
+                                    >
+                                </button>
+                                <a href="{{ exercicio.link }}" class="download-button" target="_blank">
+                                    <img src="/images/download.png" alt="Download" class="download-icon">
+                                </a>
+                            </div>
+                        </div>
+                        <p class="exercicio-description">{{ exercicio.description }}</p>
+                    </div>
+                {% endfor %}
+            </div>
+        {% endif %}
+    </div>
+
+    <script>
+        async function likeResource(resourceId) {
+            try {
+                const response = await fetch('/like', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ resource_id: resourceId })
+                });
+
+                const result = await response.json();
+                if (response.ok) {
+                    const likeIcon = document.getElementById(`like-icon-${resourceId}`);
+                    if (likeIcon.src.includes("heart_empty.png")) {
+                        likeIcon.src = "/images/heart.png";
+                        likeIcon.alt = "Gostado";
+                    } else {
+                        likeIcon.src = "/images/heart_empty.png";
+                        likeIcon.alt = "Não gostado";
+                    }
+
+                    console.log(result.message);
+                } else {
+                    alert(result.message);
+                }
+            } catch (error) {
+                console.error('Erro ao processar o gosto:', error);
+                alert('Ocorreu um erro ao processar o gosto.');
+            }
+        }
+    </script>
+</body>
+</html>

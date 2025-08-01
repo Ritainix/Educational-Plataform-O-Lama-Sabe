@@ -1,0 +1,55 @@
+Curso: Sistemas de informação
+Disciplina: Redes de computadores
+EXERCÍCIOS – INTRODUÇÃO À REDES
+
+1. Qual foi um dos maiores fatores que contribuiu para o aparecimento das redes de computadores?
+Podem ser listados vários fatores, destaca-se entre eles:
+• Fenômeno da globalização
+• Necessidade de expandir elos de comunicação
+• Compartilhamento de recursos e arquivos
+• Economia
+• Comércio eletrônico
+2. Defina como e formada uma rede de computadores?
+Uma rede de computadores é formada por um conjunto de módulos processadores capazes de trocar
+informações e compartilhar recursos interligados por um sistema de comunicação.
+3. Qual o tipo de rede cuja distância entre os módulos processadores se enquadram na faixa de alguns poucos
+metros a alguns poucos quilômetros?
+A rede LAN (Local Area Network) são redes privativas que permitem a interconexão de equipamentos presentes
+em uma pequena região, que variam entre 10m até 1 km.
+4. Como podem ser classificadas as redes de acordo com a sua abrangência geográfica?
+A classificação em ordem crescente de dimensão geográfica é: PAN (Personal Area Netowrok), LAN (Local Area
+Network), MAN (Metropolitan Area Network) e WAN (Wide Area Network)
+5. Defina quais são as formas de comunicação no enlace que conecta as estações é como ele é utilizado?
+Simplex = Enlace é utilizado em apenas um sentido
+Half-duplex = Enlace é utilizado nos dois sentidos, porém apenas um por vez
+Full-duplex = Enlace é utilizado nos dois sentidos simultaneamente.
+6. Quais são as topologias de redes existentes em redes geograficamente distribuídas(WANs)?
+Hoje as redes WAN fazem uso da topologia em malha, nesta topologia cada host é conectado a todas os outros.
+Em uma rede do tipo malha completa não há necessidade de decisões de por onde encaminhar a mensagem
+(roteamento). Como desvantagem pode ser citado a grande quantidade de ligações (custo).
+7. Quais são as topologias de redes existentes em redes Locais e Metropolitanas (LANs e MANs)?
+As topologias que podem ser encontradas são: anel, barramento e estrela (mais comum).
+• Estrela, cada estação deve ser conectada ao nó central. Vantagens nessa topologia é de que boa parte
+das situações o fluxo de informações é centralizado. A desvantagem está no fato da dependência de
+um nó central (concentrador), então, é preciso confiar neste nó central, se ele falhar, a rede para.
+• Anela: As mensagens circulam nó-a-nó até o destino. Esta topologia tem como principal vantagem o
+fluxo de informações não ser centralizado. A confiabilidade desta rede está na confiabilidade dos nós
+intermediários, pois consiste em um caminho fechado. A utilização de uma comunicação bidirecional é
+complexa, é comum a partir disto fazer uso de uma comunicação unidimensional, pois simplifica
+repetidores e torna os protocolos mais simples. As configurações mais usadas são as unidirecionais,
+• Barramento: Consiste em um único cabo no qual os computador se acoplam. A desvantagem desta
+topologia é que qualquer computador que enviar um sinal pelo barramento, permite que os demais
+computadores possam visualizar este sinal. Se o barramento falhar, todos os computadores sentirão
+os efeitos dessa falha, e ficarão impossibilitados de se comunicarem. Faz uso de cabos coaxais.
+
+8. Quais são as principais características da topologia em estrela?
+Vantagens:
+- Gerenciamento centralizado;
+- Adição de estações é feitas conectando-se as mesmas as portas de uma comunicação (hub) livre;
+- A análise de problemas na rede é feita de maneira simples;
+- Uma máquina ou cabo defeituosos não afeta o restante da rede.
+Desvantagens:
+- O número de estações fica limitados ao número de portas do concentrador (Nó central);
+- Utiliza uma quantidade maior de cabos, tendo em vista que cada estação deverá ter seu próprio cabo.
+
+
